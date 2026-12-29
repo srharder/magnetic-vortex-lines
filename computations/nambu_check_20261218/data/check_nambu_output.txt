@@ -1,0 +1,5 @@
+size of the Lagrangian form: 1.471
+basis with -i as in (C.1), D as printed: max |difference| = 0.00e+00
+basis without -i, D as printed: max |difference| = 1.47e+00
+basis without -i, partner -Y psi^T g2, D as printed: max |difference| = 1.45e+00
+basis without -i, partner -Y psi^T g2, blocks -i Phi, i Phi^*: max |difference| = 0.00e+00

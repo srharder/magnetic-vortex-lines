@@ -1,0 +1,79 @@
+{
+ "spinor_matrices": {
+  "C": {
+   "matrix": [
+    "s1"
+   ],
+   "sign": -1
+  },
+  "P_y": {
+   "matrix": [
+    "s2"
+   ],
+   "sign": -1
+  },
+  "T": {
+   "matrix": [
+    "s2"
+   ],
+   "sign": -1
+  }
+ },
+ "transport": {
+  "C": {
+   "matrix": "s1",
+   "m_upper": "0",
+   "m_lower": "1",
+   "boundary_spinor": [
+    "exp(-I*arg(sin(theta/2)))*sin(theta/2)",
+    "exp(-I*arg(sin(theta/2)))*cos(theta/2)"
+   ]
+  },
+  "P_y": {
+   "matrix": "s2",
+   "m_upper": "0",
+   "m_lower": "1",
+   "boundary_spinor": [
+    "-I*exp(-I*arg(-I*sin(theta/2)))*sin(theta/2)",
+    "I*exp(-I*arg(-I*sin(theta/2)))*cos(theta/2)"
+   ]
+  },
+  "T": {
+   "matrix": "s2",
+   "m_upper": "0",
+   "m_lower": "1",
+   "boundary_spinor": [
+    "-I*exp(-I*arg(-I*sin(theta/2)))*sin(theta/2)",
+    "I*exp(-I*arg(-I*sin(theta/2)))*cos(theta/2)"
+   ]
+  }
+ },
+ "theta_maps": {
+  "C": [
+   "pi-theta"
+  ],
+  "P_y": [
+   "theta+pi"
+  ],
+  "T": [
+   "theta+pi"
+  ]
+ },
+ "bilinear_parities": {
+  "C": {
+   "J_phi": -1,
+   "M": 1,
+   "alpha": -1
+  },
+  "P": {
+   "J_phi": -1,
+   "M": -1,
+   "alpha": -1
+  },
+  "T": {
+   "J_phi": -1,
+   "M": -1,
+   "alpha": -1
+  }
+ }
+}

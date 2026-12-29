@@ -1,0 +1,309 @@
+{
+  "conventions": {
+    "phases": "theta_j = 0 (j=1..N), theta_{N+j} = pi (j=1..N)",
+    "U1_j": "q_j(psi_j) = +1, q_j(psi_{N+j}) = -1",
+    "kappa_a_formula": "eq:qed-index: sum_i (theta_i - pi)/(2 pi) = -N/2",
+    "kappa_j_formula": "eq:hyqed-kappa-normal: (theta_j - theta_{N+j})/(2 pi) = -1/2",
+    "q_e_q_m_formula": "eq:hyqed-qeqm: q_e = (N q_M + q_1 + ... + q_N)/2, q_m = (N q_M - q_1 + q_2 + ... + q_N)/2",
+    "dressing": "W_{q_W} = exp(i q_W oint a^(1)) oriented leaving the endpoint (W_1 ends on psi with q_a=+1); kappa_a_tot = q_W - N/2 in Z",
+    "rule": "kappa_a_tot odd -> class e (L_e); kappa_a_tot even -> class m (L_m)"
+  },
+  "classes_by_N": {
+    "1": {
+      "N": 1,
+      "N_f": 2,
+      "N_mod_4": 1,
+      "kappa_a_bare": "-1/2",
+      "kappa_j": "-1/2 (all j=1..N)",
+      "dressings": {
+        "1/2": {
+          "q_W": "1/2",
+          "kappa_a_tot": 0,
+          "kappa_a_tot_mod2": 0,
+          "q_e_mod1": "0",
+          "q_m_mod1": "1/2",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "m",
+          "class_after_D": "e",
+          "class_after_X_all_pairs": "e",
+          "class_after_XC_pi": "e",
+          "spinor_dim": 1
+        },
+        "-1/2": {
+          "q_W": "-1/2",
+          "kappa_a_tot": -1,
+          "kappa_a_tot_mod2": 1,
+          "q_e_mod1": "1/2",
+          "q_m_mod1": "0",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "e",
+          "class_after_D": "m",
+          "class_after_X_all_pairs": "m",
+          "class_after_XC_pi": "m",
+          "spinor_dim": 1
+        }
+      }
+    },
+    "2": {
+      "N": 2,
+      "N_f": 4,
+      "N_mod_4": 2,
+      "kappa_a_bare": "-1",
+      "kappa_j": "-1/2 (all j=1..N)",
+      "dressings": {
+        "0": {
+          "q_W": "0",
+          "kappa_a_tot": -1,
+          "kappa_a_tot_mod2": 1,
+          "q_e_mod1": "1/2",
+          "q_m_mod1": "0",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "e",
+          "class_after_D": "m",
+          "class_after_X_all_pairs": "e",
+          "class_after_XC_pi": "e",
+          "spinor_dim": 2
+        },
+        "1": {
+          "q_W": "1",
+          "kappa_a_tot": 0,
+          "kappa_a_tot_mod2": 0,
+          "q_e_mod1": "0",
+          "q_m_mod1": "1/2",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "m",
+          "class_after_D": "e",
+          "class_after_X_all_pairs": "m",
+          "class_after_XC_pi": "m",
+          "spinor_dim": 2
+        }
+      }
+    },
+    "3": {
+      "N": 3,
+      "N_f": 6,
+      "N_mod_4": 3,
+      "kappa_a_bare": "-3/2",
+      "kappa_j": "-1/2 (all j=1..N)",
+      "dressings": {
+        "1/2": {
+          "q_W": "1/2",
+          "kappa_a_tot": -1,
+          "kappa_a_tot_mod2": 1,
+          "q_e_mod1": "1/2",
+          "q_m_mod1": "0",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "e",
+          "class_after_D": "m",
+          "class_after_X_all_pairs": "m",
+          "class_after_XC_pi": "m",
+          "spinor_dim": 4
+        },
+        "-1/2": {
+          "q_W": "-1/2",
+          "kappa_a_tot": -2,
+          "kappa_a_tot_mod2": 0,
+          "q_e_mod1": "0",
+          "q_m_mod1": "1/2",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "m",
+          "class_after_D": "e",
+          "class_after_X_all_pairs": "e",
+          "class_after_XC_pi": "e",
+          "spinor_dim": 4
+        }
+      }
+    },
+    "4": {
+      "N": 4,
+      "N_f": 8,
+      "N_mod_4": 0,
+      "kappa_a_bare": "-2",
+      "kappa_j": "-1/2 (all j=1..N)",
+      "dressings": {
+        "0": {
+          "q_W": "0",
+          "kappa_a_tot": -2,
+          "kappa_a_tot_mod2": 0,
+          "q_e_mod1": "0",
+          "q_m_mod1": "1/2",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "m",
+          "class_after_D": "e",
+          "class_after_X_all_pairs": "m",
+          "class_after_XC_pi": "m",
+          "spinor_dim": 8
+        },
+        "1": {
+          "q_W": "1",
+          "kappa_a_tot": -1,
+          "kappa_a_tot_mod2": 1,
+          "q_e_mod1": "1/2",
+          "q_m_mod1": "0",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "e",
+          "class_after_D": "m",
+          "class_after_X_all_pairs": "e",
+          "class_after_XC_pi": "e",
+          "spinor_dim": 8
+        }
+      }
+    },
+    "5": {
+      "N": 5,
+      "N_f": 10,
+      "N_mod_4": 1,
+      "kappa_a_bare": "-5/2",
+      "kappa_j": "-1/2 (all j=1..N)",
+      "dressings": {
+        "1/2": {
+          "q_W": "1/2",
+          "kappa_a_tot": -2,
+          "kappa_a_tot_mod2": 0,
+          "q_e_mod1": "0",
+          "q_m_mod1": "1/2",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "m",
+          "class_after_D": "e",
+          "class_after_X_all_pairs": "e",
+          "class_after_XC_pi": "e",
+          "spinor_dim": 16
+        },
+        "-1/2": {
+          "q_W": "-1/2",
+          "kappa_a_tot": -3,
+          "kappa_a_tot_mod2": 1,
+          "q_e_mod1": "1/2",
+          "q_m_mod1": "0",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "e",
+          "class_after_D": "m",
+          "class_after_X_all_pairs": "m",
+          "class_after_XC_pi": "m",
+          "spinor_dim": 16
+        }
+      }
+    },
+    "6": {
+      "N": 6,
+      "N_f": 12,
+      "N_mod_4": 2,
+      "kappa_a_bare": "-3",
+      "kappa_j": "-1/2 (all j=1..N)",
+      "dressings": {
+        "0": {
+          "q_W": "0",
+          "kappa_a_tot": -3,
+          "kappa_a_tot_mod2": 1,
+          "q_e_mod1": "1/2",
+          "q_m_mod1": "0",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "e",
+          "class_after_D": "m",
+          "class_after_X_all_pairs": "e",
+          "class_after_XC_pi": "e",
+          "spinor_dim": 32
+        },
+        "1": {
+          "q_W": "1",
+          "kappa_a_tot": -2,
+          "kappa_a_tot_mod2": 0,
+          "q_e_mod1": "0",
+          "q_m_mod1": "1/2",
+          "q_e_minus_q_m_mod1": "1/2",
+          "class": "m",
+          "class_after_D": "e",
+          "class_after_X_all_pairs": "m",
+          "class_after_XC_pi": "m",
+          "spinor_dim": 32
+        }
+      }
+    }
+  },
+  "pierced_sphere_m0_check": {
+    "+1/2": {
+      "theta=pi (P=0)": {
+        "lowest_abs_E": [
+          2.4580812795203236e-11,
+          -1.2246854308936876,
+          1.2246854308981125,
+          2.235528318584789
+        ],
+        "n_zero": 1,
+        "n_pos_minus_n_neg": 0
+      },
+      "theta=pi/2": {
+        "lowest_abs_E": [
+          0.3807772031093565,
+          -0.9779063935103268,
+          1.474480962070168,
+          -1.9864116265720075
+        ],
+        "n_zero": 0,
+        "n_pos_minus_n_neg": 0
+      },
+      "theta=0 (G=0)": {
+        "lowest_abs_E": [
+          -0.7071105292188323,
+          0.707110529219105,
+          1.7318184446248053,
+          -1.7318184446359408
+        ],
+        "n_zero": 0,
+        "n_pos_minus_n_neg": 0
+      },
+      "theta=-pi/2": {
+        "lowest_abs_E": [
+          -0.38077720312105645,
+          0.9779063935134973,
+          -1.474480962062458,
+          1.9864116265640026
+        ],
+        "n_zero": 0,
+        "n_pos_minus_n_neg": 0
+      }
+    },
+    "-1/2": {
+      "theta=pi (P=0)": {
+        "lowest_abs_E": [
+          -0.707111123648158,
+          0.7071111236493589,
+          -1.731819718135831,
+          1.7318197181421848
+        ],
+        "n_zero": 0,
+        "n_pos_minus_n_neg": 0
+      },
+      "theta=pi/2": {
+        "lowest_abs_E": [
+          -0.3807772031422721,
+          0.9779063936074226,
+          -1.4744809622781418,
+          1.9864116269503465
+        ],
+        "n_zero": 0,
+        "n_pos_minus_n_neg": -1
+      },
+      "theta=0 (G=0)": {
+        "lowest_abs_E": [
+          1.930620687443185e-11,
+          -1.2246845733254945,
+          1.2246845733377032,
+          -2.2355267347187957
+        ],
+        "n_zero": 1,
+        "n_pos_minus_n_neg": 0
+      },
+      "theta=-pi/2": {
+        "lowest_abs_E": [
+          0.3807772031305313,
+          -0.977906393602123,
+          1.474480962277172,
+          -1.9864116269431098
+        ],
+        "n_zero": 0,
+        "n_pos_minus_n_neg": 1
+      }
+    }
+  }
+}

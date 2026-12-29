@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Magnetic Vortex Lines and Their Fractional Endpoints: code and data"
+authors:
+  - family-names: Harder
+    given-names: Sven
+  - family-names: Sharon
+    given-names: Adar
+repository-code: "https://github.com/srharder/magnetic-vortex-lines"
+preferred-citation:
+  type: article
+  title: "Magnetic Vortex Lines and Their Fractional Endpoints"
+  authors:
+    - family-names: Harder
+      given-names: Sven
+    - family-names: Sharon
+      given-names: Adar
+  year: 2026
+  notes: "arXiv number to be added"
+license: MIT

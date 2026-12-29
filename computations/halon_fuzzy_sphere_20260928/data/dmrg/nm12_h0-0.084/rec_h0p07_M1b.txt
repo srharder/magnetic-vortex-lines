@@ -1,0 +1,3 @@
+R h0p07_M1b D 1000 E 0.37025762853584 maxdim 1000 truncerr 3.270e-07 nsweeps 10 dE_last -1.626e-08 secs 802 threads 8
+R h0p07_M1b D 1500 E 0.37024148557769 maxdim 1500 truncerr 1.178e-07 nsweeps 10 dE_last -1.618e-09 secs 1138 threads 8
+F h0p07_M1b E 0.37024148557769 maxdim 1500 secs 2069

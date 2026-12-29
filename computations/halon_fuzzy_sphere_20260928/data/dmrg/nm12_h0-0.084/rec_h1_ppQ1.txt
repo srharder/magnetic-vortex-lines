@@ -1,0 +1,3 @@
+R h1_ppQ1 D 1500 E -1.53609217104881 maxdim 1500 truncerr 1.127e-08 nsweeps 5 dE_last -1.645e-09 secs 613 threads 8
+R h1_ppQ1 D 2000 E -1.53609397104767 maxdim 2000 truncerr 4.242e-09 nsweeps 5 dE_last -2.814e-09 secs 714 threads 8
+F h1_ppQ1 E -1.53609397104767 maxdim 2000 secs 1343

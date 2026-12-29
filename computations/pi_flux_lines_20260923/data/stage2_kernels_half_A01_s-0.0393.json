@@ -1,0 +1,211 @@
+{
+ "label": "half_A01_s-0.0393",
+ "alpha": 0.5,
+ "sigma": -0.03928721267000318,
+ "f": 0.01698858138641328,
+ "A": [
+  0,
+  1
+ ],
+ "m_max": 40,
+ "F_alpha_const": -0.20902728486239244,
+ "G_alpha_const": 0.0,
+ "G_sigma_const": -0.7538723920989207,
+ "rows": [
+  {
+   "p": 0.02,
+   "Kss": 426474806.7739825,
+   "Ksb": 9.296186596115946e-20,
+   "Kbb": 426474807.60344505,
+   "Kred": 426474807.60344505,
+   "continued": false
+  },
+  {
+   "p": 0.1,
+   "Kss": -198540772.4579601,
+   "Ksb": 5.580755982323763e-19,
+   "Kbb": -198540771.62766072,
+   "Kred": -198540771.62766072,
+   "continued": false
+  },
+  {
+   "p": 0.2,
+   "Kss": 121971541.73592497,
+   "Ksb": -8.839582897986675e-19,
+   "Kbb": 121971542.56883505,
+   "Kred": 121971542.56883505,
+   "continued": false
+  },
+  {
+   "p": 0.3,
+   "Kss": 112166731.11446196,
+   "Ksb": 1.11673353161599e-18,
+   "Kbb": 112166731.95170885,
+   "Kred": 112166731.95170885,
+   "continued": false
+  },
+  {
+   "p": 0.4,
+   "Kss": 49496296.72684965,
+   "Ksb": 3.2960169560032962e-18,
+   "Kbb": 49496297.570138216,
+   "Kred": 49496297.570138216,
+   "continued": false
+  },
+  {
+   "p": 0.5,
+   "Kss": 23402710.06223206,
+   "Ksb": 2.1709454438127718e-18,
+   "Kbb": 23402710.913238052,
+   "Kred": 23402710.913238052,
+   "continued": false
+  },
+  {
+   "p": 0.6,
+   "Kss": 124839.81151803833,
+   "Ksb": -6.2127749098734794e-18,
+   "Kbb": 124840.6718808169,
+   "Kred": 124840.6718808169,
+   "continued": false
+  },
+  {
+   "p": 0.7,
+   "Kss": 56160326.40677843,
+   "Ksb": -9.430123680900532e-19,
+   "Kbb": 56160327.278094344,
+   "Kred": 56160327.278094344,
+   "continued": false
+  },
+  {
+   "p": 0.8,
+   "Kss": 85165360.85182947,
+   "Ksb": -1.4936367233645519e-18,
+   "Kbb": 85165361.73564608,
+   "Kred": 85165361.73564608,
+   "continued": false
+  },
+  {
+   "p": 0.9,
+   "Kss": -2338459.6758610965,
+   "Ksb": -2.608861477543245e-18,
+   "Kbb": -2338458.778049911,
+   "Kred": -2338458.778049911,
+   "continued": false
+  },
+  {
+   "p": 1.0,
+   "Kss": 226701.07289579697,
+   "Ksb": 3.6337713437209485e-19,
+   "Kbb": 226701.9861377205,
+   "Kred": 226701.9861377205,
+   "continued": false
+  },
+  {
+   "p": 1.15,
+   "Kss": 5298897.220777427,
+   "Ksb": -3.025495808473954e-18,
+   "Kbb": 5298898.159724634,
+   "Kred": 5298898.159724634,
+   "continued": false
+  },
+  {
+   "p": 1.3,
+   "Kss": 30324714.535011858,
+   "Ksb": 4.101439409723729e-18,
+   "Kbb": 30324715.502544787,
+   "Kred": 30324715.502544787,
+   "continued": false
+  },
+  {
+   "p": 1.5,
+   "Kss": -4357912.525474705,
+   "Ksb": -6.4569321569195315e-18,
+   "Kbb": -4357911.515724421,
+   "Kred": -4357911.515724421,
+   "continued": false
+  },
+  {
+   "p": 1.75,
+   "Kss": 2594792.452734521,
+   "Ksb": 2.354751593366955e-18,
+   "Kbb": 2594793.5211303467,
+   "Kred": 2594793.5211303467,
+   "continued": false
+  },
+  {
+   "p": 2.0,
+   "Kss": -5772039.655128885,
+   "Ksb": -1.0886490954585895e-18,
+   "Kbb": -5772038.522449645,
+   "Kred": -5772038.522449645,
+   "continued": false
+  },
+  {
+   "p": 2.5,
+   "Kss": 2093761.7148695602,
+   "Ksb": -6.677584239679277e-18,
+   "Kbb": 2093762.9896596707,
+   "Kred": 2093762.9896596707,
+   "continued": false
+  }
+ ],
+ "roots": [
+  {
+   "bracket": [
+    0.02,
+    0.1
+   ],
+   "error": "Could not find root within given tolerance. (3.07965034469438601435 > 1e-09)\nTry another starting point or tweak arguments."
+  },
+  {
+   "bracket": [
+    0.1,
+    0.2
+   ],
+   "error": "Could not find root within given tolerance. (7532.79047611446743174 > 1e-09)\nTry another starting point or tweak arguments."
+  },
+  {
+   "bracket": [
+    0.8,
+    0.9
+   ],
+   "error": "Could not find root within given tolerance. (4907.94108150570895463 > 1e-09)\nTry another starting point or tweak arguments."
+  },
+  {
+   "bracket": [
+    0.9,
+    1.0
+   ],
+   "error": "Could not find root within given tolerance. (1858.48233361987885312 > 1e-09)\nTry another starting point or tweak arguments."
+  },
+  {
+   "bracket": [
+    1.3,
+    1.5
+   ],
+   "error": "Could not find root within given tolerance. (58.0712780688926022094 > 1e-09)\nTry another starting point or tweak arguments."
+  },
+  {
+   "bracket": [
+    1.5,
+    1.75
+   ],
+   "error": "Could not find root within given tolerance. (50.8169086736693762087 > 1e-09)\nTry another starting point or tweak arguments."
+  },
+  {
+   "bracket": [
+    1.75,
+    2.0
+   ],
+   "error": "Could not find root within given tolerance. (58.0781428063717310454 > 1e-09)\nTry another starting point or tweak arguments."
+  },
+  {
+   "bracket": [
+    2.0,
+    2.5
+   ],
+   "error": "Could not find root within given tolerance. (1.23384527980033512562 > 1e-09)\nTry another starting point or tweak arguments."
+  }
+ ],
+ "seconds": 8404.33147406578
+}

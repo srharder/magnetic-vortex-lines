@@ -1,0 +1,7 @@
+R bJ D 1000 E 0.46834791801551 maxdim 1000 truncerr 1.357e-07 nsweeps 6 dE_last -4.012e-09 secs 549 threads 8
+R bJ D 1500 E 0.46824887061829 maxdim 1500 truncerr 5.326e-08 nsweeps 6 dE_last -2.945e-09 secs 853 threads 8
+R bJ D 2000 E 0.46820737130255 maxdim 2000 truncerr 3.014e-08 nsweeps 6 dE_last -1.535e-09 secs 1225 threads 8
+F bJ E 0.46820737130255 maxdim 2000 secs 2788
+R bJ D 2500 E 0.46820495280119 maxdim 2500 truncerr 1.651e-08 nsweeps 5 dE_last -1.945e-09 secs 776 threads 8
+R bJ D 3000 E 0.46820305661413 maxdim 3000 truncerr 9.498e-09 nsweeps 4 dE_last -1.789e-09 secs 764 threads 8
+F bJ E 0.46820305661413 maxdim 3000 secs 1570

@@ -1,0 +1,4 @@
+R h0p07_ppQ1 D 1000 E 0.32636675620246 maxdim 1000 truncerr 9.279e-08 nsweeps 6 dE_last -3.794e-08 secs 579 threads 8
+R h0p07_ppQ1 D 1500 E 0.32634936127741 maxdim 1500 truncerr 3.104e-08 nsweeps 6 dE_last -2.082e-08 secs 833 threads 8
+R h0p07_ppQ1 D 2000 E 0.32633320222179 maxdim 2000 truncerr 1.869e-08 nsweeps 6 dE_last -1.702e-09 secs 1134 threads 8
+F h0p07_ppQ1 E 0.32633320222179 maxdim 2000 secs 2714

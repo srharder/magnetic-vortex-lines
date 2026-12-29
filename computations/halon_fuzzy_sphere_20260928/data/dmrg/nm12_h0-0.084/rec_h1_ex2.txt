@@ -1,0 +1,2 @@
+R h1_ex2 D 1500 E -1.46863300797565 maxdim 1500 truncerr 1.373e-07 nsweeps 10 dE_last -2.515e-06 secs 1149 threads 8
+F h1_ex2 E -1.46863300797565 maxdim 1500 secs 1169

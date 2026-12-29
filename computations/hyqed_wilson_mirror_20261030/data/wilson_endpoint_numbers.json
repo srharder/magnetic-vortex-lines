@@ -1,0 +1,51 @@
+{
+  "J1": 1.9999999999998042,
+  "J2_of_t": {
+    "0.3": 1.5265566588595902e-16,
+    "0.8": -2.123301534595612e-15,
+    "1.7": 1.3600232051658168e-15,
+    "5.0": 5.637851296924623e-18
+  },
+  "Delta_psi_W_pieces_coeff_of_1_over_N": {
+    "0.0": {
+      "psi_photon": -0.13509491152311703,
+      "line_self": -0.4052847345693511,
+      "exchange": -0.0,
+      "psi_pair": 0.06754745576155852,
+      "total": -0.4728321903309096
+    },
+    "1.0": {
+      "psi_photon": 0.06754745576155852,
+      "line_self": -0.20264236728467555,
+      "exchange": -0.4052847345693114,
+      "psi_pair": 0.06754745576155852,
+      "total": -0.4728321903308699
+    },
+    "2.0": {
+      "psi_photon": 0.27018982304623407,
+      "line_self": -0.0,
+      "exchange": -0.8105694691386228,
+      "psi_pair": 0.06754745576155852,
+      "total": -0.47283219033083024
+    }
+  },
+  "Delta_psi_W_coeff_1_over_N": -0.4728321903309096,
+  "Delta_psi_W_coeff_closed_form": "-14/(3 pi^2)",
+  "pufu_f_unit_flux": 0.2650955491188586,
+  "pufu_f_unit_flux_if_zeta_in_n": 0.30676221578552515,
+  "N1": {
+    "fermion_LO": 1.0,
+    "fermion_LO_plus_1overN": 0.5271678096690904,
+    "fermion_alt_resummation_1_over_(1+x)": 0.6789639760489783,
+    "monopole_LO": 0.5301910982377172,
+    "monopole_LO_plus_N0": {
+      "DNT/DBWK neutral-GN pairing kernel": 0.6330410982377171,
+      "charge-2 pairing kernel (project pipeline, QED -0.038144 + pair 0.06244)": 0.5544910982377171
+    },
+    "gap_monopole_minus_fermion": {
+      "DNT/DBWK neutral-GN pairing kernel": 0.10587328856862677,
+      "charge-2 pairing kernel (project pipeline, QED -0.038144 + pair 0.06244)": 0.027323288568626758
+    }
+  },
+  "wilson_line_coulomb_parameter_LO": "E = 4q/(pi N); E(N=1,q=1) = 1.2732; E_c = 1/2"
+}

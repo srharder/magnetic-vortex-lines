@@ -1,0 +1,1001 @@
+{
+  "n_roots_found": 0,
+  "roots": [],
+  "scanned_range": {
+    "k_over_Nf": "j/32 for j = 0, 1, ..., 32",
+    "alpha": "[1e-4, 0.5 - 1e-4] (and [0.5 + 1e-4, 1 - 1e-4] by exact C_pi symmetry)",
+    "c_k_gt_0": "[1e-4, sqrt(1/4 - (alpha - 1/2)^2) - 1e-5] (and negative twin by c -> -c); valley scanned down to 1e-5 * (0.5 - f) in alpha",
+    "c_k_eq_0": "[1e-4, 3.0] (and negative twin by c -> -c)",
+    "electric_field": "E = 0 (eq:methods-ansatz with E = 0)"
+  },
+  "f_independent_elimination": {
+    "definition": "Phi(alpha, c) = F_std(alpha, c) - (alpha - 1/2) * G_std(alpha, c) / c; vanishes at any joint root F_f = G_f = 0 with c != 0",
+    "n_points_half_disk": 12314,
+    "n_points_phys_f_in_0_1": 6376,
+    "max_f_req_on_half_disk": {
+      "value": 0.4998995012437503,
+      "at": {
+        "alpha": 0.4999,
+        "c": 1e-05,
+        "nu": 0.00010049875621119794
+      }
+    },
+    "min_Phi_over_half_minus_alpha_all_disk": {
+      "value": 7.852432865505237e-05,
+      "at": {
+        "alpha": 0.0001,
+        "c": 1e-05,
+        "nu": 0.49990000010002,
+        "f_req": 9.93069539563647e-05,
+        "Phi": 3.925431189466068e-05
+      }
+    },
+    "min_Phi_over_half_minus_alpha_phys_f_in_0_1": {
+      "value": 7.852432865505237e-05,
+      "at": {
+        "alpha": 0.0001,
+        "c": 1e-05,
+        "nu": 0.49990000010002,
+        "f_req": 9.93069539563647e-05,
+        "Phi": 3.925431189466068e-05
+      }
+    },
+    "asymptotics": {
+      "c_to_0_exact": "Phi(alpha, 0+) = (1 - 2 alpha)^2 tan(pi alpha) / 8 > 0 for 0 < alpha < 1/2",
+      "alpha_to_half_c_to_0": "Phi(alpha, c) ~ (1/2 - alpha) / (2 pi) > 0 for alpha -> 1/2^-, c -> 0"
+    }
+  },
+  "per_f": [
+    {
+      "k_index_32": 0,
+      "k_over_Nf": 0.0,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          5e-06,
+          0.499995
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 2.2656264570436104e-15,
+        "min_F_on_valley": 1.3632504399372335e-06,
+        "alpha_at_min_F": 0.499995,
+        "c_at_min_F": 0.31358557766836137,
+        "min_F_over_half_minus_alpha": 3.927030086084861e-06,
+        "alpha_at_min_ratio": 5e-06,
+        "c_at_min_ratio": 6.005498471333544e-06,
+        "min_F_interior_margin_0p01": 0.00284426781821893,
+        "alpha_at_min_F_interior": 0.48956341367286327,
+        "c_at_min_F_interior": 0.31346270009089544
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 3.926128494045699e-05,
+        "alpha": 0.0001,
+        "c": 0.006161550277583341,
+        "F": 3.925798342829312e-05,
+        "G": 5.091486223270826e-07
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.004460131730288582,
+        "alpha": 0.011450285406513152,
+        "c": 0.08772727272727274,
+        "F": 0.004230386466775173,
+        "G": 0.0014130128779499805
+      }
+    },
+    {
+      "k_index_32": 1,
+      "k_over_Nf": 0.03125,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.0312546875,
+          0.4999953125
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 2.1744758771369277e-15,
+        "min_F_on_valley": 1.248711351632549e-06,
+        "alpha_at_min_F": 0.4999953125,
+        "c_at_min_F": 0.30422000021855594,
+        "min_F_over_half_minus_alpha": 0.02308761543811431,
+        "alpha_at_min_ratio": 0.0312546875,
+        "c_at_min_ratio": 0.00046823818055463044,
+        "min_F_interior_margin_0p01": 0.0032405814604130915,
+        "alpha_at_min_F_interior": 0.48782763039569976,
+        "c_at_min_F_interior": 0.30404768094265383
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 3.436263870232622e-05,
+        "alpha": 0.0001,
+        "c": 0.0001,
+        "F": 3.436263868833218e-05,
+        "G": 9.806855355753785e-10
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0030782826804013224,
+        "alpha": 0.48854971459348684,
+        "c": 0.30355297086410343,
+        "F": 0.0030579881875404747,
+        "G": -0.00035289163396384684
+      }
+    },
+    {
+      "k_index_32": 2,
+      "k_over_Nf": 0.0625,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.062504375,
+          0.499995625
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.8561541192951836e-15,
+        "min_F_on_valley": 1.1363221102615392e-06,
+        "alpha_at_min_F": 0.499995625,
+        "c_at_min_F": 0.2940065484394894,
+        "min_F_over_half_minus_alpha": 0.04351554618158078,
+        "alpha_at_min_ratio": 0.062504375,
+        "c_at_min_ratio": 0.0006460793305272786,
+        "min_F_interior_margin_0p01": 0.0029490885816693397,
+        "alpha_at_min_F_interior": 0.4886391217026531,
+        "c_at_min_F_interior": 0.29385086367827795
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.9455372692602428e-05,
+        "alpha": 0.0001,
+        "c": 0.0001,
+        "F": 2.945537262723644e-05,
+        "G": 1.9623350777029526e-09
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0030937582001361254,
+        "alpha": 0.48854971459348684,
+        "c": 0.2926470873693302,
+        "F": 0.002993933789277714,
+        "G": -0.000779551323730969
+      }
+    },
+    {
+      "k_index_32": 3,
+      "k_over_Nf": 0.09375,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.0937540625,
+          0.4999959375
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.942890293094024e-15,
+        "min_F_on_valley": 1.0263993672587234e-06,
+        "alpha_at_min_F": 0.4999959375,
+        "c_at_min_F": 0.2828447101372696,
+        "min_F_over_half_minus_alpha": 0.06162052456652805,
+        "alpha_at_min_ratio": 0.0937540625,
+        "c_at_min_ratio": 0.0007636324997794557,
+        "min_F_interior_margin_0p01": 0.002663955741328944,
+        "alpha_at_min_F_interior": 0.48945061300960646,
+        "c_at_min_F_interior": 0.28270446521512094
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.4548106742672548e-05,
+        "alpha": 0.0001,
+        "c": 0.0001,
+        "F": 2.4548106566140697e-05,
+        "G": 2.9439846198305267e-09
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0028617620243286735,
+        "alpha": 0.011450285406513152,
+        "c": 0.011100946155696227,
+        "F": 0.002861542447965811,
+        "G": 3.5449998301550596e-05
+      }
+    },
+    {
+      "k_index_32": 4,
+      "k_over_Nf": 0.125,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.12500375,
+          0.49999625
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.817990202823694e-15,
+        "min_F_on_valley": 9.193057052242691e-07,
+        "alpha_at_min_F": 0.49999625,
+        "c_at_min_F": 0.2706217763580122,
+        "min_F_over_half_minus_alpha": 0.07766801671867617,
+        "alpha_at_min_ratio": 0.12500375,
+        "c_at_min_ratio": 0.000841207503867774,
+        "min_F_interior_margin_0p01": 0.0029677648555135458,
+        "alpha_at_min_F_interior": 0.48788536029320884,
+        "c_at_min_F_interior": 0.270426831212484
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.964084089735514e-05,
+        "alpha": 0.0001,
+        "c": 0.0001,
+        "F": 1.9640840505044956e-05,
+        "G": 3.9256341619581e-09
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.002318661215024937,
+        "alpha": 0.011450285406513152,
+        "c": 0.011100946155696227,
+        "F": 0.002318168524516477,
+        "G": 4.7796673545521516e-05
+      }
+    },
+    {
+      "k_index_32": 5,
+      "k_over_Nf": 0.15625,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.1562534375,
+          0.4999965625
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.7694179454963432e-15,
+        "min_F_on_valley": 8.154525910698114e-07,
+        "alpha_at_min_F": 0.4999965625,
+        "c_at_min_F": 0.2572124089247461,
+        "min_F_over_half_minus_alpha": 0.09187179598404224,
+        "alpha_at_min_ratio": 0.1562534375,
+        "c_at_min_ratio": 0.0008862216771559682,
+        "min_F_interior_margin_0p01": 0.0026327069163806375,
+        "alpha_at_min_F_interior": 0.4888949136021081,
+        "c_at_min_F_interior": 0.25703791958709155
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.4733575261179029e-05,
+        "alpha": 0.0001,
+        "c": 0.0001,
+        "F": 1.4733574443949212e-05,
+        "G": 4.907283704085674e-09
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0017758133624851157,
+        "alpha": 0.011450285406513152,
+        "c": 0.011100946155696227,
+        "F": 0.0017747946010671428,
+        "G": 6.014334878949243e-05
+      }
+    },
+    {
+      "k_index_32": 6,
+      "k_over_Nf": 0.1875,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.187503125,
+          0.499996875
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.5543122344752192e-15,
+        "min_F_on_valley": 7.153006031923382e-07,
+        "alpha_at_min_F": 0.499996875,
+        "c_at_min_F": 0.24247904660188688,
+        "min_F_over_half_minus_alpha": 0.10440530428732882,
+        "alpha_at_min_ratio": 0.187503125,
+        "c_at_min_ratio": 0.0009024922744073817,
+        "min_F_interior_margin_0p01": 0.002309538889060628,
+        "alpha_at_min_F_interior": 0.48990446691100736,
+        "c_at_min_F_interior": 0.24232347074846147
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 9.82631014748014e-06,
+        "alpha": 0.0001,
+        "c": 0.0001,
+        "F": 9.82630838285347e-06,
+        "G": 5.888933246213248e-09
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.001233552467002955,
+        "alpha": 0.011450285406513152,
+        "c": 0.011100946155696227,
+        "F": 0.001231420677617809,
+        "G": 7.249002403346334e-05
+      }
+    },
+    {
+      "k_index_32": 7,
+      "k_over_Nf": 0.21875,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.2187528125,
+          0.4999971875
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.5334955527634975e-15,
+        "min_F_on_valley": 6.193545935323725e-07,
+        "alpha_at_min_F": 0.4999971875,
+        "c_at_min_F": 0.2262738124388425,
+        "min_F_over_half_minus_alpha": 0.11541002605382902,
+        "alpha_at_min_ratio": 0.2187528125,
+        "c_at_min_ratio": 0.0008925765298938003,
+        "min_F_interior_margin_0p01": 0.0024873543988509546,
+        "alpha_at_min_F_interior": 0.4886963903704364,
+        "c_at_min_F_interior": 0.2260601403231279
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 4.9190471199360885e-06,
+        "alpha": 0.0001,
+        "c": 0.0001,
+        "F": 4.91904232175773e-06,
+        "G": 6.8705827883408216e-09
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0006932572404714311,
+        "alpha": 0.011450285406513152,
+        "c": 0.011100946155696227,
+        "F": 0.000688046754168475,
+        "G": 8.483669927743424e-05
+      }
+    },
+    {
+      "k_index_32": 8,
+      "k_over_Nf": 0.25,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.2500025,
+          0.4999975
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.3600232051658168e-15,
+        "min_F_on_valley": 5.281501727093784e-07,
+        "alpha_at_min_F": 0.4999975,
+        "c_at_min_F": 0.20844295059567977,
+        "min_F_over_half_minus_alpha": 0.12500173906812168,
+        "alpha_at_min_ratio": 0.2500025,
+        "c_at_min_ratio": 0.0008586089157494034,
+        "min_F_interior_margin_0p01": 0.0021213067371050895,
+        "alpha_at_min_F_interior": 0.4899523469959435,
+        "c_at_min_F_interior": 0.20825459694879347
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.4154076011904027e-08,
+        "alpha": 0.0001,
+        "c": 0.0001,
+        "F": 1.1776260661988756e-08,
+        "G": 7.852232330468397e-09
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.00017428378074754117,
+        "alpha": 0.011450285406513152,
+        "c": 0.011100946155696227,
+        "F": 0.00014467283071914125,
+        "G": 9.718337452140518e-05
+      }
+    },
+    {
+      "k_index_32": 9,
+      "k_over_Nf": 0.28125,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.2812521875,
+          0.4999978125
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.1657341758564144e-15,
+        "min_F_on_valley": 4.4222627585312586e-07,
+        "alpha_at_min_F": 0.4999978125,
+        "c_at_min_F": 0.1888352996564096,
+        "min_F_over_half_minus_alpha": 0.13327522914223588,
+        "alpha_at_min_ratio": 0.2812521875,
+        "c_at_min_ratio": 0.000802657813130403,
+        "min_F_interior_margin_0p01": 0.002209304352254301,
+        "alpha_at_min_F_interior": 0.4890625,
+        "c_at_min_F_interior": 0.18858069890506243
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 4.33428728546558e-07,
+        "alpha": 0.0001,
+        "c": 0.0032343722666764107,
+        "F": -2.816380959573588e-07,
+        "G": 3.294547702416819e-07
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0003255185128857444,
+        "alpha": 0.011450285406513152,
+        "c": 0.025889655769511653,
+        "F": -0.00017654346898332302,
+        "G": 0.00027348620767907297
+      }
+    },
+    {
+      "k_index_32": 10,
+      "k_over_Nf": 0.3125,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.312501875,
+          0.499998125
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.5265566588595902e-15,
+        "min_F_on_valley": 3.6207692005609224e-07,
+        "alpha_at_min_F": 0.499998125,
+        "c_at_min_F": 0.1673168104955814,
+        "min_F_over_half_minus_alpha": 0.1403078737549744,
+        "alpha_at_min_ratio": 0.312501875,
+        "c_at_min_ratio": 0.0007268893437592512,
+        "min_F_interior_margin_0p01": 0.0019725808252083607,
+        "alpha_at_min_F_interior": 0.4897770100502512,
+        "c_at_min_F_interior": 0.1670561976970088
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.5129338184625704e-06,
+        "alpha": 0.0001,
+        "c": 0.004994749993749544,
+        "F": 2.430286364120766e-06,
+        "G": 6.391749090362846e-07
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0005750326872129164,
+        "alpha": 0.011450285406513152,
+        "c": 0.041595404488209385,
+        "F": -0.00021119997851672036,
+        "G": 0.0005348431175941639
+      }
+    },
+    {
+      "k_index_32": 11,
+      "k_over_Nf": 0.34375,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.3437515625,
+          0.4999984375
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.0269562977782698e-15,
+        "min_F_on_valley": 2.8807468885117676e-07,
+        "alpha_at_min_F": 0.4999984375,
+        "c_at_min_F": 0.14379332744284068,
+        "min_F_over_half_minus_alpha": 0.14616237836464488,
+        "alpha_at_min_ratio": 0.3437515625,
+        "c_at_min_ratio": 0.000633640451457548,
+        "min_F_interior_margin_0p01": 0.0019596785634193566,
+        "alpha_at_min_F_interior": 0.48936086683417085,
+        "c_at_min_F_interior": 0.1434511503266391
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 7.199925280226761e-07,
+        "alpha": 0.0001,
+        "c": 0.005221784084374523,
+        "F": -1.2450660841610713e-09,
+        "G": 7.199914514901758e-07
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0007867002392340813,
+        "alpha": 0.011450285406513152,
+        "c": 0.04944827884755826,
+        "F": -0.000316214408152082,
+        "G": 0.0007203511050092096
+      }
+    },
+    {
+      "k_index_32": 12,
+      "k_over_Nf": 0.375,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.37500125,
+          0.49999875
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 1.0408340855860843e-15,
+        "min_F_on_valley": 2.2036142193134318e-07,
+        "alpha_at_min_F": 0.49999875,
+        "c_at_min_F": 0.11824304303234026,
+        "min_F_over_half_minus_alpha": 0.15088886629432235,
+        "alpha_at_min_ratio": 0.37500125,
+        "c_at_min_ratio": 0.0005254435927755067,
+        "min_F_interior_margin_0p01": 0.0017977405922657997,
+        "alpha_at_min_F_interior": 0.4897927135678392,
+        "c_at_min_F_interior": 0.1178436343855817
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 8.824507555018073e-07,
+        "alpha": 0.0001,
+        "c": 0.005789369310936971,
+        "F": 1.0865954831687388e-07,
+        "G": 8.757353701006277e-07
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0009733541422207551,
+        "alpha": 0.011450285406513152,
+        "c": 0.057301153206907124,
+        "F": -0.00028383569224550795,
+        "G": 0.000931050796673208
+      }
+    },
+    {
+      "k_index_32": 13,
+      "k_over_Nf": 0.40625,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.4062509375,
+          0.4999990625
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 8.326672684688674e-16,
+        "min_F_on_valley": 1.5871202951075385e-07,
+        "alpha_at_min_F": 0.4999990625,
+        "c_at_min_F": 0.09075698666747908,
+        "min_F_over_half_minus_alpha": 0.15452646551214969,
+        "alpha_at_min_ratio": 0.4062509375,
+        "c_at_min_ratio": 0.0004050229609759191,
+        "min_F_interior_margin_0p01": 0.0017249328531577669,
+        "alpha_at_min_F_interior": 0.4898005653266332,
+        "c_at_min_F_interior": 0.09021616246863173
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.068374583573169e-06,
+        "alpha": 0.0001,
+        "c": 0.00624343749218693,
+        "F": 3.307240864792508e-07,
+        "G": 1.0158965643448192e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.001138061811778082,
+        "alpha": 0.011450285406513152,
+        "c": 0.06122759038658156,
+        "F": -0.00039360644754812824,
+        "G": 0.001067828943172151
+      }
+    },
+    {
+      "k_index_32": 14,
+      "k_over_Nf": 0.4375,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.437500625,
+          0.499999375
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 6.938893903907228e-16,
+        "min_F_on_valley": 1.0239868684448334e-07,
+        "alpha_at_min_F": 0.499999375,
+        "c_at_min_F": 0.061579517192872565,
+        "min_F_over_half_minus_alpha": 0.15710449474210575,
+        "alpha_at_min_ratio": 0.437500625,
+        "c_at_min_ratio": 0.00027527270609017815,
+        "min_F_interior_margin_0p01": 0.0016679550869300452,
+        "alpha_at_min_F_interior": 0.48980841708542716,
+        "c_at_min_F_interior": 0.06075461480314952
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.1827924440277075e-06,
+        "alpha": 0.0001,
+        "c": 0.006583988628124399,
+        "F": 3.3678810303989826e-07,
+        "G": 1.1338305602248622e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0012863018412054914,
+        "alpha": 0.011450285406513152,
+        "c": 0.06515402756625599,
+        "F": -0.00043828262039761774,
+        "G": 0.0012093307121486805
+      }
+    },
+    {
+      "k_index_32": 15,
+      "k_over_Nf": 0.46875,
+      "valley": {
+        "has_nonzero_G0_branch": true,
+        "alpha_range_scanned": [
+          0.4687503125,
+          0.4999996875
+        ],
+        "n_alpha_valley": 278,
+        "max_abs_G_residual": 6.38378239159465e-16,
+        "min_F_on_valley": 5.011076238311176e-08,
+        "alpha_at_min_F": 0.4999996875,
+        "c_at_min_F": 0.03113220799493689,
+        "min_F_over_half_minus_alpha": 0.15864332159344216,
+        "alpha_at_min_ratio": 0.4687503125,
+        "c_at_min_ratio": 0.0001392232863078144,
+        "min_F_interior_margin_0p01": 0.0016085717179810735,
+        "alpha_at_min_F_interior": 0.4899576005025126,
+        "c_at_min_F_interior": 0.029480816118740653
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.2424434527432553e-06,
+        "alpha": 0.0001,
+        "c": 0.0068110227187493785,
+        "F": -2.051198239593643e-07,
+        "G": 1.2253944634620566e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0014157977412802053,
+        "alpha": 0.011450285406513152,
+        "c": 0.06908046474593042,
+        "F": -0.00041348555693232307,
+        "G": 0.001354072722723007
+      }
+    },
+    {
+      "k_index_32": 16,
+      "k_over_Nf": 0.5,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.3670389417844634e-06,
+        "alpha": 0.0001,
+        "c": 0.007038056809374358,
+        "F": -3.67581878627921e-07,
+        "G": 1.3166924587235828e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0015331066525076154,
+        "alpha": 0.011450285406513152,
+        "c": 0.07300690192560486,
+        "F": -0.0003148583521001306,
+        "G": 0.0015004266813396436
+      }
+    },
+    {
+      "k_index_32": 17,
+      "k_over_Nf": 0.53125,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.4136412214507018e-06,
+        "alpha": 0.0001,
+        "c": 0.007265090899999337,
+        "F": -1.3542280682426506e-07,
+        "G": 1.4071397110367079e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0016380155119269468,
+        "alpha": 0.011450285406513152,
+        "c": 0.07497012051544208,
+        "F": -0.00037396884165198045,
+        "G": 0.0015947545650622148
+      }
+    },
+    {
+      "k_index_32": 18,
+      "k_over_Nf": 0.5625,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.5795446628156138e-06,
+        "alpha": 0.0001,
+        "c": 0.007492124990624316,
+        "F": 5.06532207800872e-07,
+        "G": 1.4961238131550695e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0017340529545016527,
+        "alpha": 0.011450285406513152,
+        "c": 0.07693333910527929,
+        "F": -0.00039852881673100964,
+        "G": 0.0016876357519473484
+      }
+    },
+    {
+      "k_index_32": 19,
+      "k_over_Nf": 0.59375,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.5563523152028089e-06,
+        "alpha": 0.0001,
+        "c": 0.007605642035936807,
+        "F": -4.8286035262414494e-08,
+        "G": 1.5556030945700064e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.001820277082830262,
+        "alpha": 0.011450285406513152,
+        "c": 0.07889655769511651,
+        "F": -0.00038745365845903497,
+        "G": 0.0017785635554637227
+      }
+    },
+    {
+      "k_index_32": 20,
+      "k_over_Nf": 0.625,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.6647956941085684e-06,
+        "alpha": 0.0001,
+        "c": 0.007719159081249295,
+        "F": -4.0958127298718397e-07,
+        "G": 1.6136256951166303e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0018976592432306172,
+        "alpha": 0.011450285406513152,
+        "c": 0.08085977628495372,
+        "F": -0.00033966165717580054,
+        "G": 0.0018670138087500015
+      }
+    },
+    {
+      "k_index_32": 21,
+      "k_over_Nf": 0.65625,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.7657677473009232e-06,
+        "alpha": 0.0001,
+        "c": 0.007832676126561786,
+        "F": -5.735598244620995e-07,
+        "G": 1.670019420597013e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0019689070072881217,
+        "alpha": 0.011450285406513152,
+        "c": 0.08282299487479095,
+        "F": -0.000254074064921791,
+        "G": 0.0019524449218562823
+      }
+    },
+    {
+      "k_index_32": 22,
+      "k_over_Nf": 0.6875,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.8061090777014464e-06,
+        "alpha": 0.0001,
+        "c": 0.007946193171874276,
+        "F": -5.364280658573813e-07,
+        "G": 1.724608631172904e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.00203842296757925,
+        "alpha": 0.011450285406513152,
+        "c": 0.08478621346462817,
+        "F": -0.0001296151453882557,
+        "G": 0.002034297940037441
+      }
+    },
+    {
+      "k_index_32": 23,
+      "k_over_Nf": 0.71875,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.8014320311336545e-06,
+        "alpha": 0.0001,
+        "c": 0.008059710217186765,
+        "F": -2.9439243131379803e-07,
+        "G": 1.7772142412155813e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0020947526360932294,
+        "alpha": 0.011450285406513152,
+        "c": 0.08478621346462817,
+        "F": -0.0003285625283533872,
+        "G": 0.0020688246110730515
+      }
+    },
+    {
+      "k_index_32": 24,
+      "k_over_Nf": 0.75,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.8343283506734154e-06,
+        "alpha": 0.0001,
+        "c": 0.008173227262499253,
+        "F": 1.5634058585588088e-07,
+        "G": 1.8276537197452071e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0021495237487874435,
+        "alpha": 0.011450285406513152,
+        "c": 0.08674943205446538,
+        "F": -0.0001478753233595644,
+        "G": 0.0021444312148778586
+      }
+    },
+    {
+      "k_index_32": 25,
+      "k_over_Nf": 0.78125,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.0469710541583052e-06,
+        "alpha": 0.0001,
+        "c": 0.008286744307811744,
+        "F": 8.195644325105367e-07,
+        "G": 1.87574109021625e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.002201817539727489,
+        "alpha": 0.011450285406513152,
+        "c": 0.08674943205446538,
+        "F": -0.0003305384254254206,
+        "G": 0.002176865826726327
+      }
+    },
+    {
+      "k_index_32": 26,
+      "k_over_Nf": 0.8125,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.0321358979992897e-06,
+        "alpha": 0.0001,
+        "c": 0.008286744307811744,
+        "F": -7.175866986936424e-07,
+        "G": 1.9012221432003517e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0022471169338620345,
+        "alpha": 0.011450285406513152,
+        "c": 0.0887126506443026,
+        "F": -9.183176418445325e-05,
+        "G": 0.00224523972919069
+      }
+    },
+    {
+      "k_index_32": 27,
+      "k_over_Nf": 0.84375,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 1.962180826495198e-06,
+        "alpha": 0.0001,
+        "c": 0.008400261353124234,
+        "F": 2.548926646148218e-07,
+        "G": 1.9455547603166902e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0022899492278764576,
+        "alpha": 0.011450285406513152,
+        "c": 0.0887126506443026,
+        "F": -0.00025784978670443347,
+        "G": 0.0022753858911728495
+      }
+    },
+    {
+      "k_index_32": 28,
+      "k_over_Nf": 0.875,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.301000868562241e-06,
+        "alpha": 0.0001,
+        "c": 0.008400261353124234,
+        "F": -1.1892871652464007e-06,
+        "G": 1.969822589906098e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0023358649312041234,
+        "alpha": 0.011450285406513152,
+        "c": 0.09067586923413981,
+        "F": 4.066212339745058e-05,
+        "G": 0.002335510986604442
+      }
+    },
+    {
+      "k_index_32": 29,
+      "k_over_Nf": 0.90625,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.012505257893137e-06,
+        "alpha": 0.0001,
+        "c": 0.008513778398436724,
+        "F": 9.877015037674516e-08,
+        "G": 2.0100800656794937e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0023656507225222967,
+        "alpha": 0.011450285406513152,
+        "c": 0.09067586923413981,
+        "F": -0.00010835076502278742,
+        "G": 0.0023631680965790903
+      }
+    },
+    {
+      "k_index_32": 30,
+      "k_over_Nf": 0.9375,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.3872187298780664e-06,
+        "alpha": 0.0001,
+        "c": 0.008513778398436724,
+        "F": -1.2511738220741917e-06,
+        "G": 2.0330709115121654e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0024046374401157167,
+        "alpha": 0.011450285406513152,
+        "c": 0.09067586923413981,
+        "F": -0.0002573636534430254,
+        "G": 0.002390825206553738
+      }
+    },
+    {
+      "k_index_32": 31,
+      "k_over_Nf": 0.96875,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.0998057104797116e-06,
+        "alpha": 0.0001,
+        "c": 0.008627295443749213,
+        "F": 3.5878377559895306e-07,
+        "G": 2.0689268290904263e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0024419169582492904,
+        "alpha": 0.011450285406513152,
+        "c": 0.09263908782397703,
+        "F": 0.00012009827791713452,
+        "G": 0.0024389618354182597
+      }
+    },
+    {
+      "k_index_32": 32,
+      "k_over_Nf": 1.0,
+      "valley": {
+        "has_nonzero_G0_branch": false,
+        "note": "G_f(alpha, c) / c > 0 everywhere on nu < 1/2 for f >= 1/2 (no c != 0 root of G = 0)."
+      },
+      "closest_2d_full_domain": {
+        "min_norm_FG": 2.274360300473276e-06,
+        "alpha": 0.0001,
+        "c": 0.008627295443749213,
+        "F": -8.95659797926463e-07,
+        "G": 2.090576069591159e-06
+      },
+      "closest_2d_interior_margin_0p01": {
+        "min_norm_FG": 0.0024639521653410388,
+        "alpha": 0.011450285406513152,
+        "c": 0.09263908782397703,
+        "F": -1.1550175379872012e-05,
+        "G": 0.002463925093532165
+      }
+    }
+  ],
+  "seconds": 6.3108460903167725
+}

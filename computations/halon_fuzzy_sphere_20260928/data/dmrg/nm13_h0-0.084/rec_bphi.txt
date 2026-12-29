@@ -1,0 +1,4 @@
+R bphi D 1000 E 0.43392793634661 maxdim 1000 truncerr 1.021e-07 nsweeps 6 dE_last -1.006e-08 secs 713 threads 8
+R bphi D 1500 E 0.43391290203929 maxdim 1500 truncerr 3.363e-08 nsweeps 6 dE_last -1.393e-09 secs 980 threads 8
+R bphi D 2000 E 0.43389492521635 maxdim 2000 truncerr 1.625e-08 nsweeps 5 dE_last -2.895e-09 secs 1070 threads 8
+F bphi E 0.43389492521635 maxdim 2000 secs 2978

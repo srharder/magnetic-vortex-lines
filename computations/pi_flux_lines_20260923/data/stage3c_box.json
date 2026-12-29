@@ -1,0 +1,542 @@
+[
+ {
+  "label": "std_half",
+  "alpha": 0.5,
+  "A": [],
+  "f": 0.0,
+  "sigma": -0.16749958731363798,
+  "stored_static": [
+   -0.3437816447728371,
+   -0.12237660064679803
+  ],
+  "rows": [
+   {
+    "matter_padding": 5.0,
+    "rho_max": 11.0,
+    "static_reduced_eigenvalues": [
+     -0.3437816447728364,
+     -0.12237660064679814,
+     0.11896122834835751,
+     0.32934547957086363
+    ],
+    "static_mode_max_s_over_max_b": 1.4401882155847774e-15,
+    "ss_block_flat_total": -0.14896419346559725,
+    "min_matter_E2": 2.2277752762397106e-09,
+    "poles": [
+     {
+      "kappa": 0.46450711804267875,
+      "kappa_times_core_radius": 0.06286420238572862,
+      "max_s_over_max_b": 1.3325689805620824e-15
+     },
+     {
+      "kappa": 0.01232899492750432,
+      "kappa_times_core_radius": 0.0016685480205365583,
+      "max_s_over_max_b": 1.5688636474060038e-15
+     }
+    ],
+    "seconds": 1.453866958618164
+   },
+   {
+    "matter_padding": 8.0,
+    "rho_max": 14.0,
+    "static_reduced_eigenvalues": [
+     -0.34382143700711204,
+     -0.12244162593071271,
+     0.11891781267783968,
+     0.32932857492042816
+    ],
+    "static_mode_max_s_over_max_b": 1.4615797943619232e-15,
+    "ss_block_flat_total": -0.14896446405384278,
+    "min_matter_E2": 5.522102815129948e-12,
+    "poles": [
+     {
+      "kappa": 0.46450719098757454,
+      "kappa_times_core_radius": 0.06286421225774676,
+      "max_s_over_max_b": 1.2727231438455787e-15
+     },
+     {
+      "kappa": 0.012329153321398756,
+      "kappa_times_core_radius": 0.0016685694568191248,
+      "max_s_over_max_b": 1.8175598050625183e-15
+     }
+    ],
+    "seconds": 2.0653159618377686
+   },
+   {
+    "matter_padding": 11.0,
+    "rho_max": 17.0,
+    "static_reduced_eigenvalues": [
+     -0.34382180321271755,
+     -0.12244222898947012,
+     0.11891740398774894,
+     0.3293284088525619
+    ],
+    "static_mode_max_s_over_max_b": 1.5427798200657039e-15,
+    "ss_block_flat_total": -0.14896446656254853,
+    "min_matter_E2": 1.3687924352063076e-14,
+    "poles": [
+     {
+      "kappa": 0.46450719119294914,
+      "kappa_times_core_radius": 0.06286421228554118,
+      "max_s_over_max_b": 1.4679442744697312e-15
+     },
+     {
+      "kappa": 0.012329154722140101,
+      "kappa_times_core_radius": 0.0016685696463888517,
+      "max_s_over_max_b": 1.4567258468975054e-15
+     }
+    ],
+    "seconds": 4.07516884803772
+   }
+  ]
+ },
+ {
+  "label": "A1_a0.43",
+  "alpha": 0.43,
+  "A": [
+   1
+  ],
+  "f": 0.016914934796291647,
+  "sigma": -0.1326401942602691,
+  "stored_static": [
+   -1.4078634373019887,
+   -0.2787397118664622
+  ],
+  "rows": [
+   {
+    "matter_padding": 5.0,
+    "rho_max": 11.0,
+    "static_reduced_eigenvalues": [
+     -1.4078634373019885,
+     -0.2787397118664629,
+     0.0851857590051279,
+     0.3241768948323143
+    ],
+    "static_mode_max_s_over_max_b": 1.204199470180545,
+    "ss_block_flat_total": -53.36732366222367,
+    "min_matter_E2": 7.913330502797203e-10,
+    "ss_block_flat_switched_part": -53.22696380271223,
+    "poles": [
+     {
+      "kappa": 0.9640919331069141,
+      "kappa_times_core_radius": 0.13047565483315768,
+      "max_s_over_max_b": 0.36291141800276955
+     },
+     {
+      "kappa": 0.025792844998449634,
+      "kappa_times_core_radius": 0.0034906819833432304,
+      "max_s_over_max_b": 0.059997248864709696
+     }
+    ],
+    "seconds": 1.7083609104156494
+   },
+   {
+    "matter_padding": 8.0,
+    "rho_max": 14.0,
+    "static_reduced_eigenvalues": [
+     -1.4115649174088296,
+     -0.30771856709348555,
+     0.07868546859619008,
+     0.3255649224722528
+    ],
+    "static_mode_max_s_over_max_b": 1.3632007811972984,
+    "ss_block_flat_total": -507.0960946932473,
+    "min_matter_E2": 1.9615276399686873e-12,
+    "ss_block_flat_switched_part": -506.955734357824,
+    "poles": [
+     {
+      "kappa": 0.992487195986084,
+      "kappa_times_core_radius": 0.13431853577748823,
+      "max_s_over_max_b": 0.3863583547399734
+     },
+     {
+      "kappa": 0.027230473713211262,
+      "kappa_times_core_radius": 0.003685243872644583,
+      "max_s_over_max_b": 0.06392724028074596
+     }
+    ],
+    "seconds": 2.4525890350341797
+   },
+   {
+    "matter_padding": 11.0,
+    "rho_max": 17.0,
+    "static_reduced_eigenvalues": [
+     -1.4109573484138105,
+     -0.32388567257592116,
+     0.07522001920879852,
+     0.3268644688215359
+    ],
+    "static_mode_max_s_over_max_b": 1.3981013686703003,
+    "ss_block_flat_total": -4812.97443526035,
+    "min_matter_E2": 4.866900120831561e-15,
+    "ss_block_flat_switched_part": -4812.83407491868,
+    "poles": [
+     {
+      "kappa": 1.0102731615931826,
+      "kappa_times_core_radius": 0.13672560447056156,
+      "max_s_over_max_b": 0.4018646829423901
+     },
+     {
+      "kappa": 0.02813431835248352,
+      "kappa_times_core_radius": 0.003807565942902388,
+      "max_s_over_max_b": 0.06659624041457227
+     }
+    ],
+    "seconds": 4.958024978637695
+   }
+  ]
+ },
+ {
+  "label": "A1_a0.46",
+  "alpha": 0.46,
+  "A": [
+   1
+  ],
+  "f": 0.018721368583238307,
+  "sigma": -0.14756274500689878,
+  "stored_static": [
+   -1.3654181119996691,
+   -0.2656470791014762
+  ],
+  "rows": [
+   {
+    "matter_padding": 5.0,
+    "rho_max": 11.0,
+    "static_reduced_eigenvalues": [
+     -1.3654181119996698,
+     -0.2656470791014746,
+     0.08359272536014177,
+     0.3206929005615828
+    ],
+    "static_mode_max_s_over_max_b": 1.6747603694233668,
+    "ss_block_flat_total": -6.784408420026335,
+    "min_matter_E2": 8.913438606059023e-10,
+    "ss_block_flat_switched_part": -6.6439583475007575,
+    "poles": [
+     {
+      "kappa": 0.7996087893914869,
+      "kappa_times_core_radius": 0.10821528199078188,
+      "max_s_over_max_b": 0.22767921109866562
+     },
+     {
+      "kappa": 0.023666993278665147,
+      "kappa_times_core_radius": 0.003202979238727157,
+      "max_s_over_max_b": 0.044259875369709344
+     }
+    ],
+    "seconds": 1.87640380859375
+   },
+   {
+    "matter_padding": 8.0,
+    "rho_max": 14.0,
+    "static_reduced_eigenvalues": [
+     -1.390552409764565,
+     -0.28252302531311896,
+     0.08000083700390509,
+     0.320948312629731
+    ],
+    "static_mode_max_s_over_max_b": 1.9608147611306215,
+    "ss_block_flat_total": -31.676416276162982,
+    "min_matter_E2": 2.2094210553430903e-12,
+    "ss_block_flat_switched_part": -31.535965905339907,
+    "poles": [
+     {
+      "kappa": 0.8086946900235781,
+      "kappa_times_core_radius": 0.10944492492628566,
+      "max_s_over_max_b": 0.23439328034908058
+     },
+     {
+      "kappa": 0.02405368226681071,
+      "kappa_times_core_radius": 0.0032553119024623157,
+      "max_s_over_max_b": 0.045306822686870626
+     }
+    ],
+    "seconds": 2.586214303970337
+   },
+   {
+    "matter_padding": 11.0,
+    "rho_max": 17.0,
+    "static_reduced_eigenvalues": [
+     -1.3956486523226004,
+     -0.2887086130098294,
+     0.07879063937312096,
+     0.32120819080880203
+    ],
+    "static_mode_max_s_over_max_b": 2.0272687540368435,
+    "ss_block_flat_total": -148.4407433850447,
+    "min_matter_E2": 5.476785508648893e-15,
+    "ss_block_flat_switched_part": -148.3002930109513,
+    "poles": [
+     {
+      "kappa": 0.8129786541814176,
+      "kappa_times_core_radius": 0.11002469642896236,
+      "max_s_over_max_b": 0.23760694841466998
+     },
+     {
+      "kappa": 0.024234600818875456,
+      "kappa_times_core_radius": 0.003279796565948756,
+      "max_s_over_max_b": 0.04581135065811854
+     }
+    ],
+    "seconds": 4.364346742630005
+   }
+  ]
+ },
+ {
+  "label": "A01_a0.47",
+  "alpha": 0.47,
+  "A": [
+   0,
+   1
+  ],
+  "f": 0.022695738626941162,
+  "sigma": -0.13329235621578267,
+  "stored_static": [
+   -12.615599859409098,
+   -0.3885341406506125
+  ],
+  "rows": [
+   {
+    "matter_padding": 5.0,
+    "rho_max": 11.0,
+    "static_reduced_eigenvalues": [
+     -12.615599859409118,
+     -0.38853414065061326,
+     0.06652545511000005,
+     0.3179157580181556
+    ],
+    "static_mode_max_s_over_max_b": 5.509630696795986,
+    "ss_block_flat_total": -10.206636921837408,
+    "min_matter_E2": 8.832013568871919e-10,
+    "ss_block_flat_switched_part": -10.077931950740048,
+    "poles": [
+     {
+      "kappa": 0.9659491941287813,
+      "kappa_times_core_radius": 0.13072700777959642,
+      "max_s_over_max_b": 0.15491240176296625
+     },
+     {
+      "kappa": 0.028675404278298008,
+      "kappa_times_core_radius": 0.0038807939599278364,
+      "max_s_over_max_b": 0.02706377489729856
+     }
+    ],
+    "seconds": 1.4840919971466064
+   },
+   {
+    "matter_padding": 8.0,
+    "rho_max": 14.0,
+    "static_reduced_eigenvalues": [
+     -19.941997983872056,
+     -0.4369375383173146,
+     0.059380368993137665,
+     0.3181719032860629
+    ],
+    "static_mode_max_s_over_max_b": 11.739376224797265,
+    "ss_block_flat_total": -48.99509509465449,
+    "min_matter_E2": 2.189238220144134e-12,
+    "ss_block_flat_switched_part": -48.866389990433724,
+    "poles": [
+     {
+      "kappa": 0.9764040697947114,
+      "kappa_times_core_radius": 0.13214192133904862,
+      "max_s_over_max_b": 0.16226810340909686
+     },
+     {
+      "kappa": 0.029166529663506118,
+      "kappa_times_core_radius": 0.003947260553039666,
+      "max_s_over_max_b": 0.028051792787367035
+     }
+    ],
+    "seconds": 2.7044589519500732
+   },
+   {
+    "matter_padding": 11.0,
+    "rho_max": 17.0,
+    "static_reduced_eigenvalues": [
+     -26.357610963195025,
+     -0.45843518245259834,
+     0.056391850863642255,
+     0.31835407835202584
+    ],
+    "static_mode_max_s_over_max_b": 17.87361210904264,
+    "ss_block_flat_total": -239.88657196735093,
+    "min_matter_E2": 5.426861310261097e-15,
+    "ss_block_flat_switched_part": -239.7578668620338,
+    "poles": [
+     {
+      "kappa": 0.9812854301727028,
+      "kappa_times_core_radius": 0.13280254162838406,
+      "max_s_over_max_b": 0.1660502471873562
+     },
+     {
+      "kappa": 0.029394432283663705,
+      "kappa_times_core_radius": 0.0039781038186890594,
+      "max_s_over_max_b": 0.028541132054665946
+     }
+    ],
+    "seconds": 3.8364551067352295
+   }
+  ]
+ },
+ {
+  "label": "half_A01_s-0.149",
+  "alpha": 0.5,
+  "A": [
+   0,
+   1
+  ],
+  "f": 0.01715955125132006,
+  "sigma": -0.14838913661409178,
+  "stored_static": [
+   -11.832220506353913,
+   -0.3132605165320509
+  ],
+  "rows": [
+   {
+    "matter_padding": 5.0,
+    "rho_max": 11.0,
+    "static_reduced_eigenvalues": [
+     -11.832220506353913,
+     -0.31326051653205056,
+     0.07421430612785299,
+     0.3176753905113323
+    ],
+    "static_mode_max_s_over_max_b": 9.232063985932544e-16,
+    "ss_block_flat_total": -1.7539682483402217,
+    "min_matter_E2": 9.975927403114737e-10,
+    "ss_block_flat_switched_part": -1.6188828250906475,
+    "poles": [
+     {
+      "kappa": 0.7947110142460938,
+      "kappa_times_core_radius": 0.10755244020425085,
+      "max_s_over_max_b": 1.0689188335736892e-15
+     },
+     {
+      "kappa": 0.024706549844457835,
+      "kappa_times_core_radius": 0.0033436679209991904,
+      "max_s_over_max_b": 1.3032906208010747e-15
+     }
+    ],
+    "seconds": 1.704392910003662
+   },
+   {
+    "matter_padding": 8.0,
+    "rho_max": 14.0,
+    "static_reduced_eigenvalues": [
+     -29.455804293647503,
+     -0.34410792929349066,
+     0.06847366393898179,
+     0.31719265720476036
+    ],
+    "static_mode_max_s_over_max_b": 1.2260004474875407e-15,
+    "ss_block_flat_total": -4.050500722516554,
+    "min_matter_E2": 2.472785172519457e-12,
+    "ss_block_flat_switched_part": -3.9154151562762887,
+    "poles": [
+     {
+      "kappa": 0.7983488557448967,
+      "kappa_times_core_radius": 0.10804476851386124,
+      "max_s_over_max_b": 1.2142165987416892e-15
+     },
+     {
+      "kappa": 0.024847539958634986,
+      "kappa_times_core_radius": 0.0033627488580349175,
+      "max_s_over_max_b": 1.3749127858249463e-15
+     }
+    ],
+    "seconds": 2.377497911453247
+   },
+   {
+    "matter_padding": 11.0,
+    "rho_max": 17.0,
+    "static_reduced_eigenvalues": [
+     -69.54223125173036,
+     -0.35709954350278633,
+     0.0661290486274182,
+     0.3168803508408691
+    ],
+    "static_mode_max_s_over_max_b": 6.533655948654275e-16,
+    "ss_block_flat_total": -9.25765748758628,
+    "min_matter_E2": 6.129422415175669e-15,
+    "ss_block_flat_switched_part": -9.122571920250376,
+    "poles": [
+     {
+      "kappa": 0.7995686668990541,
+      "kappa_times_core_radius": 0.10820985200190433,
+      "max_s_over_max_b": 8.482767201136127e-16
+     },
+     {
+      "kappa": 0.024894573333403842,
+      "kappa_times_core_radius": 0.003369114133130835,
+      "max_s_over_max_b": 1.3630650325144884e-15
+     }
+    ],
+    "seconds": 3.825413703918457
+   }
+  ]
+ },
+ {
+  "label": "zero_f0.350",
+  "alpha": 0.0,
+  "A": [
+   0
+  ],
+  "f": 0.3495780023350877,
+  "sigma": 0.04251087240771801,
+  "stored_static": [
+   0.4758059153556896,
+   0.5190308272742776
+  ],
+  "rows": [
+   {
+    "matter_padding": 5.0,
+    "rho_max": 11.0,
+    "static_reduced_eigenvalues": [
+     0.47580591535569006,
+     0.5190308272742782,
+     0.5858231660765971,
+     0.6680749776090101
+    ],
+    "static_mode_max_s_over_max_b": 1.7173942366813212e-15,
+    "ss_block_flat_total": -1.1362722817698505,
+    "min_matter_E2": 1.2022136711306305e-09,
+    "ss_block_flat_switched_part": -1.0123195226844026,
+    "poles": [],
+    "seconds": 0.8924820423126221
+   },
+   {
+    "matter_padding": 8.0,
+    "rho_max": 14.0,
+    "static_reduced_eigenvalues": [
+     0.47887590430009147,
+     0.5230470232633108,
+     0.5900968208798432,
+     0.672432654549397
+    ],
+    "static_mode_max_s_over_max_b": 1.7963297664099135e-15,
+    "ss_block_flat_total": -1.2728253359916346,
+    "min_matter_E2": 2.9799897542789564e-12,
+    "ss_block_flat_switched_part": -1.1488718117067818,
+    "poles": [],
+    "seconds": 1.4081079959869385
+   },
+   {
+    "matter_padding": 11.0,
+    "rho_max": 17.0,
+    "static_reduced_eigenvalues": [
+     0.47937167610348785,
+     0.5237303194705317,
+     0.5908273257333467,
+     0.6731768150810157
+    ],
+    "static_mode_max_s_over_max_b": 1.0303152695842707e-15,
+    "ss_block_flat_total": -1.3544372925769363,
+    "min_matter_E2": 7.386656100544066e-15,
+    "ss_block_flat_switched_part": -1.2304837566259754,
+    "poles": [],
+    "seconds": 2.411336898803711
+   }
+  ]
+ }
+]

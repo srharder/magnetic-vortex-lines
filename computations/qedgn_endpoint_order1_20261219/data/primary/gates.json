@@ -1,0 +1,32 @@
+{
+  "flags": {
+    "inner_forecast": true,
+    "inner": true,
+    "angular_forecast": true,
+    "angular": true,
+    "outer_residual": true,
+    "outer_prediction": true,
+    "reduced_residual": true,
+    "reduced_prediction": true,
+    "outer_sensitivity": false,
+    "outer_plateau": false,
+    "trace": true,
+    "energy": true,
+    "frequency": true,
+    "spectrum": true,
+    "saddle": true,
+    "cap": true
+  },
+  "sensitivities": {
+    "inner": 0.0005318775787032297,
+    "angular": 0.0004942000365996914,
+    "outer": 0.026830161999552904,
+    "trace": 0.0015218851570677945,
+    "energy": 7.0441233679216e-06,
+    "frequency": 9.48693823201671e-09,
+    "spectrum": 2.0374342474135375e-09,
+    "saddle": 0.0018612663074541735,
+    "cap": 3.2185544691433965e-14
+  },
+  "total": 0.03124644672715038
+}

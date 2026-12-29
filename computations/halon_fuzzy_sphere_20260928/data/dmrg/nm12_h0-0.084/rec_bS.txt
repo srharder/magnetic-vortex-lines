@@ -1,0 +1,3 @@
+R bS D 1000 E 0.44373379291996 maxdim 1000 truncerr 1.797e-07 nsweeps 10 dE_last -9.579e-09 secs 838 threads 8
+R bS D 1500 E 0.44372881419810 maxdim 1500 truncerr 6.240e-08 nsweeps 10 dE_last -1.446e-09 secs 1139 threads 8
+F bS E 0.44372881419810 maxdim 1500 secs 2114

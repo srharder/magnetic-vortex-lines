@@ -1,0 +1,57 @@
+% Figure 19: term diagram of the operators that the mirror C_m relates at N=1 (section 7.4). Built by make_all.py
+% (pdflatex). The six dimensions are the macros below: endpoints from
+% computations/hyqed_endpoint_order1_20261216/code/c44_mirror_range.py, the monopole M_(2) from table 5
+% (computations/monopole_charge4_20261217), the bilinear 2-16/(3 pi^2 N) at N=1.
+% Columns: the endpoints of L_m with j'=0 and j'=+-1, and the local operators. Bars: the dimension Delta.
+% Boxes: the fermion levels, one cell per angular momentum, filled or empty; circles: zero modes, squares: levels of energy
+% epsilon(j'), heights in a box not to scale. Arrows: the mirror.
+\documentclass[11pt,border=3pt]{standalone}
+\usepackage{amsmath,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{phaseA}{HTML}{1F4E9C}\definecolor{neutral}{HTML}{555555}\definecolor{matter}{HTML}{1B7F79}
+\begin{document}
+\begin{tikzpicture}[>={Stealth[length=5pt]},x=1cm,y=1cm]
+% dimensions at N=1: endpoints and monopole through O(N^0), bilinear through O(1/N)
+\def\dAzero{1.107}\def\dAone{1.419}\def\dBzero{0.872}\def\dBone{0.872}\def\dmono{1.314}\def\dbil{1.460}
+\def\h{6.4}                                   % centimeters per unit of Delta
+\def\w{0.62}                                  % width of a cell
+\def\xl{10.05}                                 % position of the column of the local operators
+\newcommand{\full}[2]{\fill[matter] (#1,#2) circle (3.1pt);}
+\newcommand{\open}[2]{\draw[matter,line width=0.7pt] (#1,#2) circle (2.8pt);}
+\newcommand{\fullsq}[2]{\fill[black] (#1-0.105,#2-0.105) rectangle (#1+0.105,#2+0.105);}
+\newcommand{\opensq}[2]{\draw[black,line width=0.7pt] (#1-0.095,#2-0.095) rectangle (#1+0.095,#2+0.095);}
+% \bard{x}{Delta}{name}
+\newcommand{\bard}[3]{\draw[line width=1.6pt] (#1-0.93,#2*\h) -- (#1+0.93,#2*\h);
+  \node[left,font=\small] at (#1-0.93,#2*\h) {#3}; \node[right,font=\small] at (#1+0.93,#2*\h) {$#2$};}
+% \cells{height}{left label}{right label}
+\newcommand{\cells}[3]{\draw[neutral!70,thin,fill=neutral!5] (-1.5*\w,0) rectangle (1.5*\w,#1);
+  \draw[neutral!70,thin] (-0.5*\w,0) -- (-0.5*\w,#1) (0.5*\w,0) -- (0.5*\w,#1);
+  \foreach \k/\t in {-1/#2,0/0,1/#3} \node[neutral,font=\scriptsize] at (\k*\w,-0.17) {$\t$};}
+% vertical axis and columns
+\draw[neutral,->] (-3.0,0.72*\h) -- (-3.0,1.77*\h) node[above,black] {$\Delta$};
+\foreach \y in {0.8,1.0,1.2,1.4,1.6} \draw[neutral] (-3.0,\y*\h) -- (-2.88,\y*\h) node[left=5pt,font=\small] {$\y$};
+\foreach \x in {2.2,7.70} \draw[neutral!45,thin] (\x,0.72*\h) -- (\x,1.82*\h);
+\node at (0,1.79*\h) {$j'=0$}; \node at (4.95,1.79*\h) {$j'=\pm1$}; \node at (\xl,1.79*\h) {local operators};
+% endpoints: position, Delta of M_(1/2,3/2), labels of the outer cells, filled fermion level, empty zero mode
+\foreach \x/\d/\b/\l/\r/\f/\z in {0/\dAzero/\dBzero/-1/+1/0/0,4.95/\dAone/\dBone/\mp1/\pm1/1/-1} {
+  \bard{\x}{\d}{$\mathcal M_{(1/2,3/2)}$}
+  \begin{scope}[shift={(\x,\d*\h+0.48)}]
+    \cells{1.02}{\l}{\r}\full{0}{0.22}
+    \foreach \k/\e in {-1/0.80,0/0.62,1/0.80} {\ifnum\k=\f \fullsq{\k*\w}{\e}\else\opensq{\k*\w}{\e}\fi}
+  \end{scope}
+  \bard{\x}{\b}{$\mathcal M_{(3/2,1/2)}$}
+  \begin{scope}[shift={(\x,\b*\h-0.58)}]
+    \cells{0.44}{\l}{\r}
+    \foreach \k in {-1,0,1} {\ifnum\k=\z \open{\k*\w}{0.22}\else\full{\k*\w}{0.22}\fi}
+  \end{scope}
+  \draw[phaseA,<->,thick] (\x,\b*\h+0.09) -- node[right] {$\mathsf C_m$} (\x,\d*\h-0.09);}
+% local operators
+\bard{\xl}{\dbil}{$\bar\psi_2\psi_1$}
+\bard{\xl}{\dmono}{$\mathcal M_{(2)}$}
+\draw[phaseA,<->,thick] (\xl,\dmono*\h+0.09) -- node[right] {$\mathsf C_m$} (\xl,\dbil*\h-0.09);
+% names of the levels, once
+\node[right,font=\footnotesize] at (5.9,\dAone*\h+0.48+0.76) {fermion};
+\node[right,font=\footnotesize,matter] at (5.9,\dAone*\h+0.48+0.22) {zero mode};
+\node[right,font=\footnotesize,matter] at (5.9,\dBone*\h-0.36) {zero modes};
+\end{tikzpicture}
+\end{document}

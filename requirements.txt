@@ -1,0 +1,13 @@
+# Python 3.12. Versions with which the results and figures of the paper were checked.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+mpmath==1.3.0
+sympy==1.14.0
+pandas==3.1.2      # only computations/hyqed_endpoint_order1_20261216
+numba==0.68.1      # speeds up the Nambu-Riccati solvers of hyqed_misc_flows and hyqed_split_flows (required by hyqed_misc_flows/code/nambu_riccati.py)
+
+# Not Python:
+#   ffmpeg for animations/
+#   pdflatex (TeX Live, with standalone, tikz, amsmath) for figures/make_all.py
+#   Julia 1.12 with FuzzifiED, ITensors, ITensorMPS, HDF5 for the DMRG runs of computations/halon_fuzzy_sphere_20260928

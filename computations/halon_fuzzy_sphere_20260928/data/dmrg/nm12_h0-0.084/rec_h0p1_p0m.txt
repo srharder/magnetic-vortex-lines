@@ -1,0 +1,4 @@
+R h0p1_p0m D 1000 E 0.30753435514795 maxdim 1000 truncerr 4.810e-08 nsweeps 6 dE_last -6.394e-09 secs 527 threads 8
+R h0p1_p0m D 1500 E 0.30752178630137 maxdim 1500 truncerr 1.595e-08 nsweeps 6 dE_last -2.173e-09 secs 847 threads 8
+R h0p1_p0m D 2000 E 0.30751998524601 maxdim 2000 truncerr 7.108e-09 nsweeps 5 dE_last -2.360e-09 secs 975 threads 8
+F h0p1_p0m E 0.30751998524601 maxdim 2000 secs 2533

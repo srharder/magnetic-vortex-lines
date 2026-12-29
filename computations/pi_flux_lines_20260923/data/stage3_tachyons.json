@@ -1,0 +1,962 @@
+{
+ "validation_alternate_bc": [
+  {
+   "f": 0.006033966689567238,
+   "sigma_continuum": -0.16276130963287033,
+   "sigma_lattice": -0.16195104426972523,
+   "current": -1.6653345369377348e-16
+  },
+  {
+   "f": 0.01532091774556251,
+   "sigma_continuum": -0.15153639172715513,
+   "sigma_lattice": -0.15105148750290492,
+   "current": -7.771561172376096e-16
+  },
+  {
+   "f": 0.025043975165336966,
+   "sigma_continuum": -0.13189278539215354,
+   "sigma_lattice": -0.13345018668458192,
+   "current": -6.661338147750939e-16
+  }
+ ],
+ "saddles": [
+  {
+   "label": "std_half",
+   "regulator": "coarse",
+   "alpha": 0.5,
+   "A": [],
+   "f_continuum": 0.0,
+   "sigma_continuum": -0.1683737686,
+   "calibration": {
+    "sigma": -0.16749958731363798,
+    "f": 0.0,
+    "gap_residual": 2.220446049250313e-16,
+    "current": -4.996003610813204e-16,
+    "converged": true
+   },
+   "max_scalar_force": 0.00017421063720424618,
+   "max_gauge_force": 9.85599457814271e-15,
+   "min_matter_E2": 2.2277752762397106e-09,
+   "static_reduced_eigenvalues": [
+    -0.3437816447728371,
+    -0.12237660064679803,
+    0.11896122834835611,
+    0.32934547957086413,
+    0.5044381201561814,
+    0.6531861304720498
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 0.46450711804267875,
+     "kappa_times_core_radius": 0.06286420238572862,
+     "eigenvalue": -7.426770091619037e-12,
+     "full_residual": 7.018821404406726e-13,
+     "peak_rho": 0.0,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 6.25494281069617e-16,
+     "s_norm_over_b_norm": 9.196178632333763e-16
+    },
+    {
+     "index": 1,
+     "kappa": 0.01232899492750432,
+     "kappa_times_core_radius": 0.0016685480205365583,
+     "eigenvalue": -3.0703951266500044e-15,
+     "full_residual": 6.933729125011381e-17,
+     "peak_rho": 3.6000000000000005,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 1.5688636474060038e-15,
+     "s_norm_over_b_norm": 9.525706129859678e-16
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.5,
+     "core_sigma": -0.16749958731363798,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [],
+     "alt_fraction": 0.0,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [],
+    "continuum_certified": false
+   },
+   "seconds": 6.533837080001831
+  },
+  {
+   "label": "A1_a0.43",
+   "regulator": "coarse",
+   "alpha": 0.43,
+   "A": [
+    1
+   ],
+   "f_continuum": 0.01233327585911797,
+   "sigma_continuum": -0.1332721907263144,
+   "calibration": {
+    "sigma": -0.1326401942602691,
+    "f": 0.016914934796291647,
+    "gap_residual": -5.642153411145046e-13,
+    "current": 6.395994844865527e-13,
+    "converged": true,
+    "message": "The solution converged."
+   },
+   "max_scalar_force": 0.012445017142823015,
+   "max_gauge_force": 0.013797552755992589,
+   "min_matter_E2": 7.913330502797203e-10,
+   "static_reduced_eigenvalues": [
+    -1.4078634373019887,
+    -0.2787397118664622,
+    0.08518575900512838,
+    0.3241768948323138,
+    0.5055167802328381,
+    0.6563484383883159
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 0.9640919331069141,
+     "kappa_times_core_radius": 0.13047565483315768,
+     "eigenvalue": -5.672387535359663e-12,
+     "full_residual": 7.796402766987676e-13,
+     "peak_rho": -0.5999999999999999,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 0.0455025318682656,
+     "s_norm_over_b_norm": 0.14372271703584485
+    },
+    {
+     "index": 1,
+     "kappa": 0.025792844998449634,
+     "kappa_times_core_radius": 0.0034906819833432304,
+     "eigenvalue": -3.960653212693511e-14,
+     "full_residual": 2.6616789976650055e-16,
+     "peak_rho": 2.8,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": -0.05958587318877704,
+     "s_norm_over_b_norm": 0.0671846676443171
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.43,
+     "core_sigma": -0.1326401942602691,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      1
+     ],
+     "alt_fraction": 0.016914934796291647,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [
+     [
+      1,
+      false,
+      0.9830850652037083
+     ],
+     [
+      1,
+      true,
+      0.016914934796291647
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 20.16913390159607
+  },
+  {
+   "label": "A1_a0.46",
+   "regulator": "coarse",
+   "alpha": 0.46,
+   "A": [
+    1
+   ],
+   "f_continuum": 0.01731334447105559,
+   "sigma_continuum": -0.14829519238130962,
+   "calibration": {
+    "sigma": -0.14756274500689878,
+    "f": 0.018721368583238307,
+    "gap_residual": 6.394884621840902e-14,
+    "current": -7.049916206369744e-14,
+    "converged": true,
+    "message": "The solution converged."
+   },
+   "max_scalar_force": 0.005964493923359966,
+   "max_gauge_force": 0.006164676440758318,
+   "min_matter_E2": 8.913438606059023e-10,
+   "static_reduced_eigenvalues": [
+    -1.3654181119996691,
+    -0.2656470791014762,
+    0.08359272536014142,
+    0.32069290056158384,
+    0.5017642494608595,
+    0.6538689337770569
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 0.7996087893914869,
+     "kappa_times_core_radius": 0.10821528199078188,
+     "eigenvalue": -6.0308719157195245e-15,
+     "full_residual": 7.69951208559157e-16,
+     "peak_rho": -0.3999999999999999,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 0.03590681450010961,
+     "s_norm_over_b_norm": 0.09484250243611426
+    },
+    {
+     "index": 1,
+     "kappa": 0.023666993278665147,
+     "kappa_times_core_radius": 0.003202979238727157,
+     "eigenvalue": -6.054184371931554e-14,
+     "full_residual": 7.822704989226007e-16,
+     "peak_rho": 3.0,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": -0.03321274770170806,
+     "s_norm_over_b_norm": 0.042280889285301944
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.46,
+     "core_sigma": -0.14756274500689878,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      1
+     ],
+     "alt_fraction": 0.018721368583238307,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [
+     [
+      1,
+      false,
+      0.9812786314167616
+     ],
+     [
+      1,
+      true,
+      0.018721368583238307
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 14.74620795249939
+  },
+  {
+   "label": "A1_a0.49",
+   "regulator": "coarse",
+   "alpha": 0.49,
+   "A": [
+    1
+   ],
+   "f_continuum": 0.009105694995687889,
+   "sigma_continuum": -0.1633640916505626,
+   "calibration": {
+    "sigma": -0.16252605045256624,
+    "f": 0.009201523091002285,
+    "gap_residual": 4.440892098500626e-15,
+    "current": -2.609024107869118e-15,
+    "converged": true,
+    "message": "The solution converged."
+   },
+   "max_scalar_force": 0.0012870477255773518,
+   "max_gauge_force": 0.001117253641819888,
+   "min_matter_E2": 1.0090864963864565e-09,
+   "static_reduced_eigenvalues": [
+    -1.0479516269538447,
+    -0.18215281414693454,
+    0.09648939717176912,
+    0.3234646189136672,
+    0.5000172224804822,
+    0.6522844914675027
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 0.5712947397515269,
+     "kappa_times_core_radius": 0.07731633541585983,
+     "eigenvalue": 2.488613909244395e-12,
+     "full_residual": 2.632624519422702e-13,
+     "peak_rho": -0.19999999999999996,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 0.015542356665952628,
+     "s_norm_over_b_norm": 0.03054080069512129
+    },
+    {
+     "index": 1,
+     "kappa": 0.017377009167757636,
+     "kappa_times_core_radius": 0.0023517224575236952,
+     "eigenvalue": -1.738078389926273e-15,
+     "full_residual": 3.305611179741235e-17,
+     "peak_rho": 3.2,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": -0.01348190765254739,
+     "s_norm_over_b_norm": 0.020381912827180538
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.49,
+     "core_sigma": -0.16252605045256624,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      1
+     ],
+     "alt_fraction": 0.009201523091002285,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [
+     [
+      1,
+      false,
+      0.9907984769089977
+     ],
+     [
+      1,
+      true,
+      0.009201523091002285
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 9.188581943511963
+  },
+  {
+   "label": "A01_a0.43",
+   "regulator": "coarse",
+   "alpha": 0.43,
+   "A": [
+    0,
+    1
+   ],
+   "f_continuum": 0.011807751744296014,
+   "sigma_continuum": -0.127739775592902,
+   "calibration": {
+    "sigma": -0.1241293495658383,
+    "f": 0.017150118644463735,
+    "gap_residual": 1.0333955913210957e-12,
+    "current": -1.1678435996032022e-12,
+    "converged": true,
+    "message": "The solution converged."
+   },
+   "max_scalar_force": 0.015346978962813338,
+   "max_gauge_force": 0.015415156234184147,
+   "min_matter_E2": 7.753044480029354e-10,
+   "static_reduced_eigenvalues": [
+    -3.516900986824046,
+    -0.33586919671162685,
+    0.07900356816358083,
+    0.32409766294128234,
+    0.5056922134357672,
+    0.657305308402719
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 1.0463227831434476,
+     "kappa_times_core_radius": 0.14160439021363938,
+     "eigenvalue": 3.298765704786397e-14,
+     "full_residual": 4.647150201929679e-15,
+     "peak_rho": -0.5999999999999999,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 0.03368637943451467,
+     "s_norm_over_b_norm": 0.1352866226926553
+    },
+    {
+     "index": 1,
+     "kappa": 0.02769092080380716,
+     "kappa_times_core_radius": 0.003747558610065853,
+     "eigenvalue": -9.984813831403316e-15,
+     "full_residual": 6.113955635510287e-17,
+     "peak_rho": 2.8,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": -0.06466959280998184,
+     "s_norm_over_b_norm": 0.0702824879293199
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.43,
+     "core_sigma": -0.1241293495658383,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      0,
+      1
+     ],
+     "alt_fraction": 0.017150118644463735,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [
+     [
+      0,
+      false,
+      0.9828498813555363
+     ],
+     [
+      0,
+      true,
+      0.017150118644463735
+     ],
+     [
+      1,
+      false,
+      0.9828498813555363
+     ],
+     [
+      1,
+      true,
+      0.017150118644463735
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 20.779268741607666
+  },
+  {
+   "label": "A01_a0.47",
+   "regulator": "coarse",
+   "alpha": 0.47,
+   "A": [
+    0,
+    1
+   ],
+   "f_continuum": 0.020480478786279857,
+   "sigma_continuum": -0.13637379015632217,
+   "calibration": {
+    "sigma": -0.13329235621578267,
+    "f": 0.022695738626941162,
+    "gap_residual": -2.646771690706373e-13,
+    "current": 3.1019631308026874e-13,
+    "converged": false,
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+   },
+   "max_scalar_force": 0.00986209612274107,
+   "max_gauge_force": 0.0058190067242721525,
+   "min_matter_E2": 8.832013568871919e-10,
+   "static_reduced_eigenvalues": [
+    -12.615599859409098,
+    -0.3885341406506125,
+    0.06652545510999903,
+    0.31791575801815614,
+    0.50141764299883,
+    0.6552012033668284
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 0.9659491941287813,
+     "kappa_times_core_radius": 0.13072700777959642,
+     "eigenvalue": 6.624491991293507e-16,
+     "full_residual": 1.2453834179113768e-16,
+     "peak_rho": -0.5999999999999999,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 0.019465679664314728,
+     "s_norm_over_b_norm": 0.061548716172954085
+    },
+    {
+     "index": 1,
+     "kappa": 0.028675404278298008,
+     "kappa_times_core_radius": 0.0038807939599278364,
+     "eigenvalue": -4.506943117469812e-16,
+     "full_residual": 2.5300495439834325e-17,
+     "peak_rho": 2.8,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": -0.026100849478334447,
+     "s_norm_over_b_norm": 0.029670132743496468
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.47,
+     "core_sigma": -0.13329235621578267,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      0,
+      1
+     ],
+     "alt_fraction": 0.022695738626941162,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [
+     [
+      0,
+      false,
+      0.9773042613730588
+     ],
+     [
+      0,
+      true,
+      0.022695738626941162
+     ],
+     [
+      1,
+      false,
+      0.9773042613730588
+     ],
+     [
+      1,
+      true,
+      0.022695738626941162
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 16.062144994735718
+  },
+  {
+   "label": "zero_f0.153",
+   "regulator": "coarse",
+   "alpha": 0.0,
+   "A": [
+    0
+   ],
+   "f_continuum": 0.15254312784579607,
+   "sigma_continuum": 0.15833333333333333,
+   "calibration": {
+    "sigma": 0.17670907164079025,
+    "f": 0.15254312784579607,
+    "gap_residual": -1.5261125696497402e-12,
+    "current": 0.0,
+    "converged": true
+   },
+   "max_scalar_force": 0.08574837458190261,
+   "max_gauge_force": 6.8550513534494684e-15,
+   "min_matter_E2": 8.205842427099791e-10,
+   "static_reduced_eigenvalues": [
+    0.5087964894345519,
+    0.5788870646771702,
+    0.6383514772300899,
+    0.7095551926273106,
+    0.7906520851507647,
+    0.8766344914205575
+   ],
+   "n_negative": 0,
+   "poles": [],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.0,
+     "core_sigma": 0.17670907164079025,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      0
+     ],
+     "alt_fraction": 0.15254312784579607,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [
+     [
+      0,
+      false,
+      0.847456872154204
+     ],
+     [
+      0,
+      true,
+      0.15254312784579607
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 5.848357677459717
+  },
+  {
+   "label": "zero_f0.350",
+   "regulator": "coarse",
+   "alpha": 0.0,
+   "A": [
+    0
+   ],
+   "f_continuum": 0.3495780023350877,
+   "sigma_continuum": 0.041666666666666664,
+   "calibration": {
+    "sigma": 0.04251087240771801,
+    "f": 0.3495780023350877,
+    "gap_residual": -1.7763568394002505e-15,
+    "current": 6.938893903907228e-16,
+    "converged": true
+   },
+   "max_scalar_force": 0.010775549418054694,
+   "max_gauge_force": 8.83092087573896e-15,
+   "min_matter_E2": 1.2022136711306305e-09,
+   "static_reduced_eigenvalues": [
+    0.4758059153556896,
+    0.5190308272742776,
+    0.5858231660765966,
+    0.6680749776090091,
+    0.7588957877165677,
+    0.8531790727983877
+   ],
+   "n_negative": 0,
+   "poles": [],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.0,
+     "core_sigma": 0.04251087240771801,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      0
+     ],
+     "alt_fraction": 0.3495780023350877,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [
+     [
+      0,
+      false,
+      0.6504219976649124
+     ],
+     [
+      0,
+      true,
+      0.3495780023350877
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 6.137448072433472
+  },
+  {
+   "label": "half_A01_s-0.149",
+   "regulator": "coarse",
+   "alpha": 0.5,
+   "A": [
+    0,
+    1
+   ],
+   "f_continuum": 0.01715955125132006,
+   "sigma_continuum": -0.14873016225072633,
+   "calibration": {
+    "sigma": -0.14838913661409178,
+    "f": 0.01715955125132006,
+    "gap_residual": -1.2656542480726785e-14,
+    "current": -2.7755575615628914e-16,
+    "converged": true
+   },
+   "max_scalar_force": 0.0047047635754986225,
+   "max_gauge_force": 1.4316336295314907e-14,
+   "min_matter_E2": 9.975927403114737e-10,
+   "static_reduced_eigenvalues": [
+    -11.832220506353913,
+    -0.3132605165320509,
+    0.07421430612785272,
+    0.31767539051133187,
+    0.49829257307647845,
+    0.6528669204623944
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 0.7947110142460938,
+     "kappa_times_core_radius": 0.10755244020425085,
+     "eigenvalue": -3.3956247151186456e-13,
+     "full_residual": 4.249649962667464e-14,
+     "peak_rho": -0.3999999999999999,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 1.0689188335736892e-15,
+     "s_norm_over_b_norm": 5.370895980707413e-16
+    },
+    {
+     "index": 1,
+     "kappa": 0.024706549844457835,
+     "kappa_times_core_radius": 0.0033436679209991904,
+     "eigenvalue": -6.197163808113938e-15,
+     "full_residual": 9.514898107646321e-17,
+     "peak_rho": 3.0,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 4.864765243683134e-16,
+     "s_norm_over_b_norm": 6.867645786263496e-16
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.2,
+     "field_spacing": 0.2,
+     "angular_sites": 24,
+     "core_holonomy": 0.5,
+     "core_sigma": -0.14838913661409178,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      0,
+      1
+     ],
+     "alt_fraction": 0.01715955125132006,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.2,
+    "bulk_counterterm_coefficient": 1.7541675250810143,
+    "terms": [
+     [
+      0,
+      false,
+      0.9828404487486799
+     ],
+     [
+      0,
+      true,
+      0.01715955125132006
+     ],
+     [
+      1,
+      false,
+      0.9828404487486799
+     ],
+     [
+      1,
+      true,
+      0.01715955125132006
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 7.350336790084839
+  },
+  {
+   "label": "half_A01_s-0.081",
+   "error": "f(a) and f(b) must have different signs"
+  },
+  {
+   "label": "std_half",
+   "regulator": "finer",
+   "alpha": 0.5,
+   "A": [],
+   "f_continuum": 0.0,
+   "sigma_continuum": -0.1683737686,
+   "calibration": {
+    "sigma": -0.1679200198614712,
+    "f": 0.0,
+    "gap_residual": -1.1102230246251565e-15,
+    "current": -5.551115123125783e-17,
+    "converged": true
+   },
+   "max_scalar_force": 0.00020425454959854784,
+   "max_gauge_force": 2.872608033917367e-14,
+   "min_matter_E2": 2.2369398285913567e-09,
+   "static_reduced_eigenvalues": [
+    -0.34102348009701594,
+    -0.11557177205433028,
+    0.13329943907775835,
+    0.35427146275256105,
+    0.5425785573544748,
+    0.7069624674097728
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 0.43853044081626563,
+     "kappa_times_core_radius": 0.05934864141574593,
+     "eigenvalue": 3.8567827037627654e-12,
+     "full_residual": 1.266014339438947e-13,
+     "peak_rho": 0.10000000000000009,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": -1.9243492645375397e-16,
+     "s_norm_over_b_norm": 5.733341212791751e-16
+    },
+    {
+     "index": 1,
+     "kappa": 0.010804693421897797,
+     "kappa_times_core_radius": 0.0014622562445373044,
+     "eigenvalue": -1.618266161599048e-14,
+     "full_residual": 8.831084423595901e-17,
+     "peak_rho": 3.8,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 2.160969862681314e-16,
+     "s_norm_over_b_norm": 5.533123709074964e-16
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.1,
+     "field_spacing": 0.1,
+     "angular_sites": 40,
+     "core_holonomy": 0.5,
+     "core_sigma": -0.1679200198614712,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [],
+     "alt_fraction": 0.0,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.1,
+    "bulk_counterterm_coefficient": 1.5818094321554084,
+    "terms": [],
+    "continuum_certified": false
+   },
+   "seconds": 77.37885403633118
+  },
+  {
+   "label": "A1_a0.46",
+   "regulator": "finer",
+   "alpha": 0.46,
+   "A": [
+    1
+   ],
+   "f_continuum": 0.01731334447105559,
+   "sigma_continuum": -0.14829519238130962,
+   "calibration": {
+    "sigma": -0.14792157885835003,
+    "f": 0.018736502845413186,
+    "gap_residual": -4.585221091701897e-13,
+    "current": 4.931888231141102e-13,
+    "converged": true,
+    "message": "The solution converged."
+   },
+   "max_scalar_force": 0.006182650368676016,
+   "max_gauge_force": 0.006370913779214803,
+   "min_matter_E2": 8.916692225376757e-10,
+   "static_reduced_eigenvalues": [
+    -1.341501239927616,
+    -0.26057377183352487,
+    0.09685335608164358,
+    0.3448184221123343,
+    0.539080809328606,
+    0.7069342008688484
+   ],
+   "n_negative": 2,
+   "poles": [
+    {
+     "index": 0,
+     "kappa": 0.7771451761278361,
+     "kappa_times_core_radius": 0.10517516252722796,
+     "eigenvalue": -3.061059438244607e-14,
+     "full_residual": 1.3764671601924696e-15,
+     "peak_rho": -0.3999999999999999,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": 0.03739509981707699,
+     "s_norm_over_b_norm": 0.10538971745038395
+    },
+    {
+     "index": 1,
+     "kappa": 0.02145396100825996,
+     "kappa_times_core_radius": 0.0029034778896001065,
+     "eigenvalue": -9.493878400802023e-14,
+     "full_residual": 5.054424801235395e-16,
+     "peak_rho": 3.1000000000000005,
+     "b_sign_at_peak": 1.0,
+     "s_over_b_at_peak": -0.03322967661528541,
+     "s_norm_over_b_norm": 0.04245894083751024
+    }
+   ],
+   "metadata": {
+    "config": {
+     "core_rho": -2,
+     "outer_rho": 6.0,
+     "matter_padding": 5.0,
+     "spacing": 0.1,
+     "field_spacing": 0.1,
+     "angular_sites": 40,
+     "core_holonomy": 0.46,
+     "core_sigma": -0.14792157885835003,
+     "ir_holonomy": null,
+     "ir_sigma": null,
+     "alt_channels": [
+      1
+     ],
+     "alt_fraction": 0.018736502845413186,
+     "calibration_padding": 8.0
+    },
+    "spacing": 0.1,
+    "bulk_counterterm_coefficient": 1.5818094321554084,
+    "terms": [
+     [
+      1,
+      false,
+      0.9812634971545868
+     ],
+     [
+      1,
+      true,
+      0.018736502845413186
+     ]
+    ],
+    "continuum_certified": false
+   },
+   "seconds": 135.43529224395752
+  }
+ ]
+}

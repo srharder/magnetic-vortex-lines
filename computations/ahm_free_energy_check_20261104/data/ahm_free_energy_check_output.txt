@@ -1,0 +1,5 @@
+G(0.3,0) = -0.137638192047   closed form -0.137638192047
+Sigma_*  = -0.1683737709   (gap root: -0.1683737686)
+Delta F: alpha leg 0.010618, Sigma leg 0.015117, total 0.025736
+log g_*/N_f = 2 pi Delta F = 0.16170   (paper: 0.1617)
+tricritical pi-flux line (Sigma = 0): log g/N_f = 0.06672

@@ -1,0 +1,6 @@
+R h1_p0m D 1500 E -0.57995886720683 maxdim 1500 truncerr 1.464e-08 nsweeps 6 dE_last -2.127e-09 secs 748 threads 8
+R h1_p0m D 2000 E -0.57996014167767 maxdim 2000 truncerr 6.110e-09 nsweeps 4 dE_last -2.242e-09 secs 615 threads 8
+F h1_p0m E -0.57996014167767 maxdim 2000 secs 1384
+R h1_p0m D 2500 E -0.57996119631339 maxdim 2500 truncerr 3.020e-09 nsweeps 4 dE_last -4.981e-10 secs 879 threads 8
+R h1_p0m D 3000 E -0.57996171189863 maxdim 3000 truncerr 1.490e-09 nsweeps 3 dE_last -1.421e-09 secs 733 threads 8
+F h1_p0m E -0.57996171189863 maxdim 3000 secs 1656

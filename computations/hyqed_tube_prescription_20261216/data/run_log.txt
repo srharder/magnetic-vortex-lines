@@ -1,0 +1,28 @@
+1. sphere around an endpoint: the two lowest levels of the channel k = 0 (energy, mean polar angle; north = 0, tube at pi), and q_j with the outer mode empty
+   m3=+4: levels [(0.0, 0.201), (-3.995, 2.993)]   total q_j (cutoffs 8,12,16) = [-0.1069 -0.0506 -0.0291]
+   m3=-4: levels [(0.0, 0.201), (3.995, 2.993)]   total q_j (cutoffs 8,12,16) = [-0.8931 -0.9494 -0.9709]
+   m3=+12: levels [(-0.0, 0.201), (-7.2578, 0.588)]   total q_j (cutoffs 8,12,16) = [-0.4395 -0.3098 -0.2108]
+   m3=-12: levels [(-0.0, 0.201), (7.2578, 0.588)]   total q_j (cutoffs 8,12,16) = [-0.5605 -0.6902 -0.7892]
+3. one flavour, mass M in the core (r<1), flux pi at r=1: outgoing/incoming = (F+iG)/(F-iG), theta = pi at M = 0
+   M=-30: theta/pi = 1.4946, pi+2arctan(I1/I0) = 0.5054, charge (theta-pi)/2pi = +0.2473
+   M=-1: theta/pi = 1.2673, pi+2arctan(I1/I0) = 0.7327, charge (theta-pi)/2pi = +0.1336
+   M=+0: theta/pi = 1.0000, pi+2arctan(I1/I0) = 1.0000, charge (theta-pi)/2pi = +0.0000
+   M=+1: theta/pi = 0.7327, pi+2arctan(I1/I0) = 1.2673, charge (theta-pi)/2pi = -0.1336
+   M=+30: theta/pi = 0.5054, pi+2arctan(I1/I0) = 1.4946, charge (theta-pi)/2pi = -0.2473
+2. wall: |W|, |V| and phases against W = e^{i theta_j}/(cosh^2 I - e^{i delta} sinh^2 I), V = sinh I cosh I (1 - e^{i delta})/(same)
+   m r1=+0.00 I=0.4: |W|=1.000000 (1.000000) |V|=0.000000 (0.000000)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=nan  unitary 1e-16
+   m r1=+0.00 I=1.0: |W|=1.000000 (1.000000) |V|=0.000000 (0.000000)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=nan  unitary 9e-16
+   m r1=+0.00 I=2.0: |W|=1.000000 (1.000000) |V|=0.000000 (0.000000)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=nan  unitary 4e-15
+   m r1=+0.35 I=0.4: |W|=0.958526 (0.958526) |V|=0.285006 (0.285006)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 2e-16
+   m r1=+0.35 I=1.0: |W|=0.635711 (0.635711) |V|=0.771927 (0.771927)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 3e-16
+   m r1=+0.35 I=2.0: |W|=0.108799 (0.108799) |V|=0.994064 (0.994064)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 2e-16
+   m r1=+2.00 I=0.4: |W|=0.768140 (0.768140) |V|=0.640282 (0.640282)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 7e-17
+   m r1=+2.00 I=1.0: |W|=0.281856 (0.281856) |V|=0.959457 (0.959457)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 3e-16
+   m r1=+2.00 I=2.0: |W|=0.039012 (0.039012) |V|=0.999239 (0.999239)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 2e-16
+   m r1=-2.00 I=0.4: |W|=0.768140 (0.768140) |V|=0.640282 (0.640282)  W/(-W_formula)=1.000000-0.000000j  V/V_formula=0.000000+1.000000j  unitary 7e-17
+   m r1=-2.00 I=1.0: |W|=0.281856 (0.281856) |V|=0.959457 (0.959457)  W/(-W_formula)=1.000000-0.000000j  V/V_formula=0.000000+1.000000j  unitary 3e-16
+   m r1=-2.00 I=2.0: |W|=0.039012 (0.039012) |V|=0.999239 (0.999239)  W/(-W_formula)=1.000000-0.000000j  V/V_formula=0.000000+1.000000j  unitary 2e-16
+   m r1=+20.00 I=0.4: |W|=0.747808 (0.747808) |V|=0.663915 (0.663915)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 2e-16
+   m r1=+20.00 I=1.0: |W|=0.265884 (0.265884) |V|=0.964005 (0.964005)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 3e-16
+   m r1=+20.00 I=2.0: |W|=0.036631 (0.036631) |V|=0.999329 (0.999329)  W/(-W_formula)=1.000000+0.000000j  V/V_formula=-0.000000+1.000000j  unitary 4e-16
+   largest deviation: 5.651879498746864e-12

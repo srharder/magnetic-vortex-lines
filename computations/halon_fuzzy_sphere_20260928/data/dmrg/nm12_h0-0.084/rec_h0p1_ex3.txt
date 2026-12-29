@@ -1,0 +1,3 @@
+R h0p1_ex3 D 1000 E 0.30469077087378 maxdim 1000 truncerr 3.172e-07 nsweeps 10 dE_last -1.364e-08 secs 731 threads 8
+R h0p1_ex3 D 1500 E 0.30465202920237 maxdim 1500 truncerr 1.238e-07 nsweeps 10 dE_last -2.927e-08 secs 1067 threads 8
+F h0p1_ex3 E 0.30465202920237 maxdim 1500 secs 1905

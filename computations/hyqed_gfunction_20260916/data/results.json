@@ -1,0 +1,98 @@
+{
+  "status": "completed_leading_large_Nf_determinant",
+  "N_f_convention": "N_f=2N",
+  "normalization": "g_identity=1; standard radial quantization; no extra decoupled core Hilbert space",
+  "scope": "Leading log(g) for the paired conformal candidate; collective corrections and full stability are not established.",
+  "d_star": 0.3135855776965633,
+  "gap_residual": 0.0,
+  "direct_density": {
+    "d": 0.3135855776965633,
+    "density": 0.005176282919704662,
+    "polynomial": 0.0032718780959594073,
+    "curvature_contribution": -0.004941141802547498,
+    "circle_contribution": 0.006845546626292753,
+    "quadrature_error_estimate": 3.4808479188489897e-13
+  },
+  "log_g_per_pair": 0.20435145874240324,
+  "log_g_per_dirac": 0.10217572937120162,
+  "free_log_g_per_dirac": 0.27985639484436275,
+  "free_reference_from_current": 0.2798563948443626,
+  "pairing_density_shift": -0.009001407668049478,
+  "pairing_log_g_shift_per_pair": -0.3553613309463225,
+  "integrated_gap_log_g_per_pair": 0.204351458742403,
+  "direct_minus_integrated": 2.220446049250313e-16,
+  "free_current_minus_exact": -1.6653345369377348e-16,
+  "formal_g_at_Nf2": 1.2267292224100748,
+  "derivative_checks": [
+    {
+      "d": 0.1,
+      "finite_difference": -1.531430426827962,
+      "from_gap": -1.5314304278170363,
+      "absolute_error": 9.890743779550348e-10
+    },
+    {
+      "d": 0.2,
+      "finite_difference": -0.9126091682160052,
+      "from_gap": -0.912609169350886,
+      "absolute_error": 1.1348807449351739e-09
+    },
+    {
+      "d": 0.3135855776965633,
+      "finite_difference": 1.2864709297844e-09,
+      "from_gap": 0.0,
+      "absolute_error": 1.2864709297844e-09
+    },
+    {
+      "d": 0.45,
+      "finite_difference": 1.431628435291654,
+      "from_gap": 1.4316284337992933,
+      "absolute_error": 1.4923606794781108e-09
+    },
+    {
+      "d": 0.8,
+      "finite_difference": 7.022288935171205,
+      "from_gap": 7.022288933528767,
+      "absolute_error": 1.6424381854562853e-09
+    }
+  ],
+  "tail_checks": [
+    {
+      "upper": 2.0,
+      "log_g_per_pair": 0.2043431895285443
+    },
+    {
+      "upper": 4.0,
+      "log_g_per_pair": 0.20435145868269067
+    },
+    {
+      "upper": 6.0,
+      "log_g_per_pair": 0.2043514587424018
+    },
+    {
+      "upper": 8.0,
+      "log_g_per_pair": 0.20435145874240246
+    },
+    {
+      "upper": 12.0,
+      "log_g_per_pair": 0.20435145874240193
+    }
+  ],
+  "high_precision": {
+    "precision": 55,
+    "d": "0.31358557769656330328300804578771261610949561615422",
+    "gap_residual": "-1.2535291931114104165649975776331657138256470766987e-57",
+    "density": "0.0051762829197046587521816679397123757144242469000271",
+    "log_g_per_pair": "0.20435145874240310053254693213147443192456397047834",
+    "log_g_per_dirac": "0.10217572937120155026627346606573721596228198523917",
+    "formal_g_at_Nf2": "1.2267292224100745254361369738764375982696031908902",
+    "free_per_dirac": "0.27985639484436277508518838701358586028337672599747",
+    "free_spectral_minus_exact": "-5.0978941156238472864924172728566777778915345766164e-57",
+    "potential_shift": "-0.0090014076680494763685386302267865933707627043825135"
+  },
+  "seconds": 4.29200291633606,
+  "source_sha256": {
+    "computations/hyqed_gfunction_20260916/code/compute_hyqed_gfunction.py": "5be12814035ddd7ff5cbf524e9e3436f59cf11d0108fe0536f1f37d7edd79d19",
+    "src/adar_piflux/hyqed_gfunction.py": "2eddace8401154a7e453abc7158c6dbc3e116a9aceefe13762d592d2b66f1f4d",
+    "src/adar_piflux/hyqed_paired.py": "239503ad0fed6b6185ca2f262ac4beb987ce3f1280d4a5a3e5beb780a873ac15"
+  }
+}

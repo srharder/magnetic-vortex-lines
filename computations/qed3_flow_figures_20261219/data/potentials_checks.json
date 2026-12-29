@@ -1,0 +1,29 @@
+{
+  "runtime_s": 3.3301286697387695,
+  "special_values": {
+    "V_std_2pi_half_mpmath_60dps": "0.279856394844363",
+    "V_std_2pi_half_quad": 0.27985639484436275,
+    "V_std_2pi_half_quad_err": 3.1070301314480046e-15,
+    "V_std_2pi_half_closed": 0.27985639484436275,
+    "V_std_2pi_half_rounded_4dp": 0.2799,
+    "V_std_2pi_one_mpmath_60dps": "0.693147180559945",
+    "V_std_2pi_one_quad": 0.6931471805599452,
+    "V_std_2pi_one_minus_log2": -1.1102230246251565e-16,
+    "F_std_half": 0.15915494309189535,
+    "F_std_half_exact": 0.15915494309189535,
+    "cusp_slope_left_2piV": 0.999999949513608,
+    "cusp_slope_right_std_2piV": 1.0000000494336803,
+    "cusp_slope_right_alt_2piV": -0.9999999489584965,
+    "cusp_slope_jump_min_2piV": -1.9999998984721046,
+    "cusp_slope_jump_exact": -2.0
+  },
+  "cross_checks": {
+    "n_alpha_checked": 101,
+    "max_abs_V2pi_quad_vs_mpmath_50dps": 1.1102230246251565e-16,
+    "max_abs_Fstd_modesum_j400_vs_closed": 3.46340178758453e-11,
+    "n_f_min_checked": 101,
+    "max_abs_alpha_ir_num_vs_eq_qed_flow_endpoint": 1.948492112768818e-06,
+    "max_abs_alpha_ir_root_vs_eq_qed_flow_endpoint": 6.83481049534862e-16,
+    "monotonicity_checked_outside_quarter_threequarter": true
+  }
+}
