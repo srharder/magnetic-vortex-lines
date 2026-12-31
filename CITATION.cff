@@ -16,5 +16,9 @@ preferred-citation:
     - family-names: Sharon
       given-names: Adar
   year: 2026
-  notes: "arXiv number to be added"
+  url: "https://arxiv.org/abs/2612.47300"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.47300"
+      description: "arXiv preprint"
 license: MIT

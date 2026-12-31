@@ -1,6 +1,6 @@
 # Magnetic Vortex Lines and Their Fractional Endpoints — code and data
 
-Sven Harder, Adar Sharon. arXiv: to appear.
+Sven Harder, Adar Sharon. [arXiv:2612.47300](https://arxiv.org/abs/2612.47300).
 
 This repository holds the code and the data behind the figures, tables and quoted numbers of the paper. Each folder has a README
 that says what it computes, which item of the paper it gives, how to run it, how long it takes, and its caveats. Numbers that the
